@@ -26,7 +26,7 @@
   document.getElementById('alt').innerHTML = `<section class="trust"><div class="wrap trust-row"><div><b>Hızlı Kargo</b><span>DHL ile hızlı gönderim</span></div><div><b>Güvenli Ödeme</b><span>Shopier güvencesiyle kartla ödeme</span></div><div><b>Taze Ürün</b><span>Yeni mahsul, özenli paketleme</span></div><div><b>Kolay İade</b><span>14 gün içinde iade hakkı</span></div></div></section>
 <footer class="footer"><div class="wrap foot-grid"><div>${logo}<p>Karadeniz'in doğal lezzetlerini sofranıza getiriyoruz.</p></div>
 <div><h4>Kategoriler</h4>${cats.map(c => `<a href="kategori/${esc(c.kod)}.html">${esc(c.ad)}</a>`).join('')}</div>
-<div><h4>Kurumsal</h4><a href="hakkimizda.html">Hikâyemiz</a><a href="iade.html">İade ve Değişim</a><a href="kvkk.html">KVKK Aydınlatma Metni</a></div>
+<div><h4>Kurumsal</h4><a href="hakkimizda.html">Hikâyemiz</a><a href="findik-ezmesi-rehberi.html">Fındık Ezmesi Rehberi</a><a href="iade.html">İade ve Değişim</a><a href="kvkk.html">KVKK Aydınlatma Metni</a></div>
 <div><h4>İletişim</h4><p>${s.telefon ? esc(s.telefon) + "<br>" : ""}${esc(s.eposta)}</p><p class="social">${s.instagram ? `<a href="${esc(s.instagram)}" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 100 10.2 5.1 5.1 0 000-10.2zm0 8.4a3.3 3.3 0 110-6.6 3.3 3.3 0 010 6.6zm5.3-9.8a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"/></svg> @catonut_tr</a>` : ''}${s.facebook ? `<a href="${esc(s.facebook)}" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0022 12z"/></svg> @catonut_tr</a>` : ''}</p></div>
 </div><div class="wrap copy">© ${new Date().getFullYear()} Çatonut · Tüm hakları saklıdır.</div></footer>`;
 
@@ -45,7 +45,7 @@
     main.innerHTML = `<section class="banner" aria-label="Kampanya"><a href="${shop}" rel="noopener" class="bn-mobile"><img src="img/banner/banner-mobil.jpg?v=2" alt="Çatonut ürün ailesiyle tanışın"></a>
 <div class="bn-slides"><a href="${shop}" rel="noopener" class="on"><img src="img/banner/banner-1.jpg?v=2" alt="Çatonut ürün ailesi: kakaolu fındık kreması, kavrulmuş fındık ve fındık krokan"></a><a href="${shop}" rel="noopener"><img src="img/banner/banner-2.jpg?v=2" alt="Çatonut kakaolu fındık kreması, %40 fındık, 320 g" loading="lazy"></a><div class="bn-dots"><button class="on" aria-label="1. görsel"></button><button aria-label="2. görsel"></button></div></div></section>
 <section class="hero"><div class="wrap hero-row"><div class="hero-text"><span class="eyebrow">Yağlı Fındıktan</span><h1>Karadeniz'den sofranıza<br><em>taze ve doğal</em> lezzet</h1><p>Siparişe göre kavrulan iç fındık, %85 fındıklı fındık ezmesi ve %40 fındıklı kakaolu fındık kreması. Özenle paketlenir, kapınıza gelir.</p><div class="hero-cta"><a class="btn big" href="#urunler">Alışverişe Başla</a><a class="btn big light" href="kategori/findik.html">Fındıkları İncele</a></div></div>
-<div class="hero-pics"><img class="p1" src="${pic('kavrulmus-ic-findik-500g')}" alt=""><img class="p2" src="${pic('saf-findik-ezmesi')}" alt=""><img class="p3" src="${pic('kakaolu-findik-kremasi')}" alt=""></div></div></section>
+<div class="hero-pics"><img class="p1" src="${pic('kavrulmus-ic-findik-500g')}" alt=""><img class="p2" src="${pic('findik-ezmesi-350g')}" alt=""><img class="p3" src="${pic('kakaolu-findik-kremasi')}" alt=""></div></div></section>
 <section class="perks"><div class="wrap perk-row"><div><b>🌰 Yağlı fındıktan</b><span>Aroması yoğun, seçilmiş fındık</span></div><div><b>🌱 Tarladan sofraya</b><span>Kendi tarlamızdan, aracısız</span></div><div><b>🔒 Güvenli ödeme</b><span>Shopier ile kart veya havale</span></div><div><b>🚚 Hızlı kargo</b><span>DHL ile Türkiye'nin her yerine</span></div></div></section>
 <section class="story"><div class="wrap story-row"><div class="story-badge">Örencik<br>Fındığından</div><div><span class="eyebrow">Hikâyemiz</span><h2>Adı Çağatay’dan, lezzeti Terme fındığından</h2><p>Fındığın başkenti Terme’nin bereketli topraklarında yetişen titizlikle seçilmiş fındıkları, özenle hazırladığımız lezzetlerle buluşturuyoruz. Her kavanozda Çağatay’ın adını, Karadeniz’in fındık kokusunu ve ailemizden gelen sevgiyi yaşatıyoruz. Amacımız; doğallıktan ödün vermeden, kendi tarlamızdaki emeği hiçbir aracı olmadan doğrudan sofranıza ulaştırmak.</p></div></div></section>
 <section class="wrap"><h2 class="sec-title">Kategoriler</h2><div class="cats">${cats.map(c => `<a class="cat" href="kategori/${esc(c.kod)}.html"><img src="${esc(img(c.kod))}" alt="" loading="lazy"><span>${esc(c.ad)}</span></a>`).join('')}</div></section>
@@ -56,8 +56,8 @@
     dots.forEach((d, i) => d.addEventListener('click', () => show(i)));
     setInterval(() => show((cur + 1) % sl.length), 5000);
   } else if (page === 'kategori') {
-    const k = kod || q.get('k'), name = catName(k) || 'Ürünler'; setTitle(name);
-    main.innerHTML = `<section class="wrap"><nav class="crumbs"><a href="./">Ana Sayfa</a> / ${esc(name)}</nav><h1>${esc(name)}</h1>${grid(all.filter(p => p.kategori === k))}</section>`;
+    const k = kod || q.get('k'), name = catName(k) || 'Ürünler', cat = cats.find(c => c.kod === k) || {}; setTitle(name);
+    main.innerHTML = `<section class="wrap"><nav class="crumbs"><a href="./">Ana Sayfa</a> / ${esc(name)}</nav><h1>${esc(name)}</h1>${cat.aciklama ? `<p class="lead">${esc(cat.aciklama)}${k === 'findik-ezmesi' ? ' <a href="findik-ezmesi-rehberi.html">Fındık ezmesi rehberi →</a>' : ''}</p>` : ''}${grid(all.filter(p => p.kategori === k))}</section>`;
   } else if (page === 'ara') {
     const t = (q.get('q') || '').toLocaleLowerCase('tr').trim(); setTitle('Arama');
     const res = t ? all.filter(p => [p.ad, p.baslik, p.kisa].join(' ').toLocaleLowerCase('tr').includes(t)) : [];
@@ -75,6 +75,7 @@
 <div class="buy">${buyBtn(p, 'big')}</div>
 <ul class="perks"><li>Ödeme Shopier güvencesiyle kredi/banka kartı ile</li><li>DHL ile hızlı teslimat</li></ul></div></div>
 <div class="pd-desc"><h2>Ürün Açıklaması</h2>${nl2p(p.aciklama)}</div>
+${(p.sss || []).length ? `<div class="pd-desc sss"><h2>Sık Sorulan Sorular</h2>${p.sss.map(([s, c]) => `<h3>${esc(s)}</h3><p>${esc(c)}</p>`).join('')}</div>` : ''}
 ${rel.length ? `<h2 class="sec-title">Benzer Ürünler</h2>${grid(rel)}` : ''}</section>`;
   } else if (page === 'iletisim') {
     main.querySelector('.iletisim-bilgi').innerHTML = `${s.telefon ? "Telefon: " + esc(s.telefon) + "<br>" : ""}E-posta: ${esc(s.eposta)}`;

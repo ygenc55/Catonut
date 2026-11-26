@@ -82,6 +82,12 @@ const pages = {
       potentialAction: { '@type': 'SearchAction', target: SITE + '/ara.html?q={q}', 'query-input': 'required name=q' } }] },
   'hakkimizda.html': { path: '/hakkimizda.html', title: 'Hikâyemiz | Çatonut',
     desc: 'Adı Çağatay’dan, lezzeti Terme fındığından: Çatonut’un hikâyesi ve kendi tarlamızdan sofranıza aracısız fındık yolculuğu.' },
+  'findik-ezmesi-rehberi.html': { path: '/findik-ezmesi-rehberi.html', title: 'Fındık Ezmesi Nedir, Nasıl Tüketilir? | Çatonut Rehber', type: 'article',
+    desc: 'Fındık ezmesi nedir, kakaolu fındık kremasından farkı ne, fındık oranına neden bakılmalı? Tüketim ve saklama önerileriyle kısa rehber.',
+    image: (all.find(p => p.kategori === 'findik-ezmesi') || {}).gorsel,
+    schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: 'Fındık Ezmesi Nedir, Nasıl Tüketilir?', inLanguage: 'tr',
+      author: { '@type': 'Organization', name: 'Çatonut' }, publisher: { '@type': 'Organization', name: 'Çatonut' },
+      mainEntityOfPage: SITE + '/findik-ezmesi-rehberi.html' }] },
   'iletisim.html': { path: '/iletisim.html', title: 'İletişim | Çatonut', desc: `Çatonut ile iletişime geçin: sipariş, toptan alım ve ürün soruları için ${s.eposta || 'bize yazın'}.` },
   'iade.html': { path: '/iade.html', title: 'İade ve Değişim | Çatonut', desc: 'Çatonut iade ve değişim koşulları: 14 gün içinde iade hakkı ve süreç adımları.' },
   'kvkk.html': { path: '/kvkk.html', title: 'KVKK Aydınlatma Metni | Çatonut', desc: 'Çatonut kişisel verilerin korunması (KVKK) aydınlatma metni.' },
@@ -94,7 +100,7 @@ for (const [f, c] of Object.entries(pages)) {
   let html = setHead(readFileSync(f, 'utf8'), seoHead(c), false);
   if (!c.skipRender) html = await prerender(html, c.path);
   write(f, html);
-  if (!c.noindex) urls.push({ loc: c.path, pri: c.path === '/' ? '1.0' : '0.3' });
+  if (!c.noindex) urls.push({ loc: c.path, pri: c.path === '/' ? '1.0' : c.type === 'article' ? '0.6' : '0.3' });
 }
 
 // Şablon: urun.html'in temiz hâli (seo bloğu ve önceden render edilmiş içerik olmadan)
@@ -117,15 +123,21 @@ for (const p of all) {
       { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: SITE + '/' },
       { '@type': 'ListItem', position: 2, name: cat.ad, item: `${SITE}/kategori/${p.kategori}.html` },
       { '@type': 'ListItem', position: 3, name: p.ad, item: SITE + path }] }];
+  if ((p.sss || []).length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: p.sss.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
   let html = setHead(tpl('urun', p.kod), seoHead({ title, desc, path, image: p.gorsel, type: 'product', schema }), true);
   write(path.slice(1), await prerender(html, path));
   urls.push({ loc: path, pri: '0.9', img: abs(p.gorsel) });
+  for (const old of p.eski_kodlar || []) write(`urun/${old}.html`, `<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>${esc(p.ad)} | Çatonut</title>
+<link rel="canonical" href="${SITE + path}"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0; url=${path}">
+<script>location.replace(${JSON.stringify(path)} + location.hash)</script></head><body><p><a href="${path}">${esc(p.ad)}</a></p></body></html>
+`);
 }
 
 // --- Kategori sayfaları ---
 for (const c of cats) {
   const path = `/kategori/${c.kod}.html`, ps = all.filter(p => p.kategori === c.kod);
-  const desc = clip(`Çatonut ${c.ad}: ${ps.map(p => p.ad).join(', ') || 'yakında'}. Terme'nin yağlı fındığından, Shopier güvencesiyle sipariş verin.`);
+  const desc = clip(c.aciklama || `Çatonut ${c.ad}: ${ps.map(p => p.ad).join(', ') || 'yakında'}. Terme'nin yağlı fındığından, Shopier güvencesiyle sipariş verin.`);
   const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: c.ad,
     itemListElement: ps.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/urun/${p.kod}.html`, name: p.ad })) }];
   let html = setHead(tpl('kategori', c.kod), seoHead({ title: `${c.ad} | Çatonut`, desc, path, image: (ps[0] || {}).gorsel, schema }), true);

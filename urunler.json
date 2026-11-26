@@ -10,15 +10,18 @@
   "kategoriler": [
     {
       "ad": "Fındık",
-      "kod": "findik"
+      "kod": "findik",
+      "aciklama": "Çatonut fındıkları kendi bahçemizden gelen yağlı Karadeniz fındığıdır. En tazesini göndermek için fındıklarımızı siparişe göre kavurup paketliyoruz. Atıştırmalık olarak, kahvaltıda ya da tatlı ve hamur işlerinde kullanabilirsiniz."
     },
     {
       "ad": "Kakaolu Fındık Kreması",
-      "kod": "kakaolu-findik-kremasi"
+      "kod": "kakaolu-findik-kremasi",
+      "aciklama": "Kakaolu fındık kreması, fındık ve kakaonun buluştuğu kahvaltılık bir kremadır. Çatonut Kakaolu Fındık Kreması %40 fındık oranıyla Terme’de üretilir; ekmeğe, krepe ve tatlılara sürülerek tüketilir."
     },
     {
       "ad": "Fındık Ezmesi",
-      "kod": "findik-ezmesi"
+      "kod": "findik-ezmesi",
+      "aciklama": "Fındık ezmesi, kavrulmuş fındığın ince çekilmesiyle hazırlanan sürülebilir bir ezmedir. Çatonut Fındık Ezmesi %85 fındık oranıyla fındığın kendi tadını öne çıkarır; Terme’nin yağlı fındığından hazırlanır ve 350 g cam kavanozda gönderilir. Fındık ezmesi hakkında daha fazlası için rehberimize göz atın."
     }
   ],
   "urunler": [
@@ -30,39 +33,92 @@
       "fiyat": 500,
       "eski_fiyat": null,
       "kisa": "Yağlı fındık, taze kavrulmuş ve kabuğu soyulmuş.",
-      "aciklama": "Seçilmiş yağlı fındıklar özenle kavrulup paketlenir. Atıştırmalık olarak, kahvaltıda ya da tatlılarınızda kullanabilirsiniz.\n\nSaklama: Serin ve kuru yerde, ağzı kapalı olarak muhafaza ediniz.",
+      "aciklama": "Çatonut Kavrulmuş İç Fındık, kendi bahçemizden gelen yağlı Karadeniz fındığıdır. En tazesini göndermek için fındıklarımızı siparişe göre kavurup 500 g’lık paketlerde gönderiyoruz.\n\nFındıklarımız Terme’de, Değer Fındık tesisinde Çatonut adına kavrulur ve paketlenir.\n\nNasıl tüketilir?\n– Atıştırmalık olarak tek başına.\n– Kahvaltıda, yoğurt ve yulafla.\n– Baklava, kek, kurabiye ve tatlılarda.\n\nSaklama: Serin ve kuru yerde, ağzı kapalı olarak muhafaza ediniz.",
       "gorsel": "img/urunler/kavrulmus-ic-findik-500g-paket.jpg",
       "shopier_link": "https://www.shopier.com/catonut/52178205",
       "stokta": true,
-      "one_cikan": true
+      "one_cikan": true,
+      "sss": [
+        [
+          "Fındıklar ne zaman kavruluyor?",
+          "En tazesini göndermek için fındıklarımızı siparişe göre kavuruyoruz."
+        ],
+        [
+          "Fındıklar nereden geliyor?",
+          "Kendi bahçemizden; yağlı Karadeniz fındığı."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Satın Al” düğmesiyle Shopier’deki ürün sayfasına gidip kart ile güvenli ödeme yapabilirsiniz. Siparişiniz DHL ile gönderilir."
+        ]
+      ]
     },
     {
-      "kod": "saf-findik-ezmesi",
+      "kod": "findik-ezmesi-350g",
       "ad": "ÇATONUT Premium %85 Fındık Ezmesi 350 g",
-      "baslik": "ÇATONUT Premium %85 Fındık Ezmesi 350 g",
+      "baslik": "ÇATONUT Premium Fındık Ezmesi 350 g – %85 Fındık",
       "kategori": "findik-ezmesi",
       "fiyat": 299,
       "eski_fiyat": null,
-      "kisa": "%85 fındık oranıyla yoğun fındık ezmesi, 350 g cam kavanoz.",
-      "aciklama": "Kavrulmuş Karadeniz fındığından hazırlanan, %85 fındık oranlı yoğun kıvamlı ezme. Kahvaltıda ekmeğe sürebilir, smoothie ve tatlılarda kullanabilirsiniz.\n\nAçıldıktan sonra serin yerde saklayınız.",
+      "kisa": "%85 fındık oranıyla, Terme’nin yağlı fındığından yoğun kıvamlı fındık ezmesi. 350 g cam kavanoz.",
+      "aciklama": "ÇATONUT Premium Fındık Ezmesi, Terme’de yetişen yağlı Karadeniz fındığının kavrulup ince çekilmesiyle hazırlanır. Ürünün %85’i fındıktır; bu yüzden kıvamı yoğun, fındık aroması belirgindir.\n\nFındık ezmemiz Terme’de, Değer Fındık tesisinde Çatonut adına üretilir ve 350 g cam kavanozda kapınıza gelir.\n\nNasıl tüketilir?\n– Kahvaltıda ekmeğe, galetaya ya da krepe sürün.\n– Yulaf lapasına, yoğurda ve smoothie’lere bir kaşık ekleyin.\n– Kek, kurabiye ve tatlılarda fındık aroması için kullanın.\n\nFındık ezmesinin üstünde zamanla yağ toplanabilir; bu fındığın kendi yağıdır. Kullanmadan önce karıştırmanız yeterlidir.\n\nİçindekiler ve besin değerleri kavanoz etiketinde yer alır.\n\nSaklama: Açıldıktan sonra serin yerde, ağzı kapalı saklayınız.",
       "gorsel": "img/urunler/findik-ezmesi-350g.jpg",
       "shopier_link": "https://www.shopier.com/catonut/52544418",
       "stokta": true,
-      "one_cikan": true
+      "one_cikan": true,
+      "eski_kodlar": [
+        "saf-findik-ezmesi"
+      ],
+      "sss": [
+        [
+          "Fındık ezmesi ile kakaolu fındık kreması arasındaki fark nedir?",
+          "Fındık ezmemiz %85 fındık oranıyla fındığın kendi tadını öne çıkarır. Kakaolu fındık kremamız ise %40 fındık ve kakaoyla hazırlanır; daha tatlı, çikolatalı bir kahvaltılıktır."
+        ],
+        [
+          "Fındık ezmesinde hangi fındık kullanılıyor?",
+          "Terme (Samsun) yöresinin yağlı Karadeniz fındığı kullanılıyor."
+        ],
+        [
+          "Kavanozun üstünde yağ toplanması normal mi?",
+          "Evet. Bu fındığın kendi yağıdır; kullanmadan önce karıştırmanız yeterlidir."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Satın Al” düğmesiyle Shopier’deki ürün sayfasına gidip kart ile güvenli ödeme yapabilirsiniz. Siparişiniz DHL ile gönderilir."
+        ]
+      ]
     },
     {
       "kod": "kakaolu-findik-kremasi",
       "ad": "ÇATONUT Premium Kakaolu Fındık Kreması 320 g",
-      "baslik": "ÇATONUT Premium Kakaolu Fındık Kreması 320 g",
+      "baslik": "ÇATONUT Premium Kakaolu Fındık Kreması 320 g – %40 Fındık",
       "kategori": "kakaolu-findik-kremasi",
       "fiyat": 299,
       "eski_fiyat": null,
       "kisa": "%40 fındıklı, kakaolu premium kahvaltılık krema, 320 g cam kavanoz.",
-      "aciklama": "Karadeniz fındığı ve kakaoyla hazırlanan premium kahvaltılık krema. Ekmeğe, krepe ve tatlılara.\n\nAçıldıktan sonra serin yerde saklayınız.",
+      "aciklama": "ÇATONUT Premium Kakaolu Fındık Kreması, Karadeniz fındığı ve kakaoyla hazırlanan kahvaltılık bir kremadır. Ürünün %40’ı fındıktır; fındık tadı kakaonun altında kaybolmaz.\n\nKremamız Terme’de, Ünye Tarım tesisinde Çatonut adına üretilir ve 320 g cam kavanozda kapınıza gelir.\n\nNasıl tüketilir?\n– Kahvaltıda ekmeğe, krepe ve pankeke sürün.\n– Kek, kurabiye ve pasta aralarında dolgu olarak kullanın.\n– Meyveyle ya da dondurmanın üstünde deneyin.\n\nİçindekiler ve besin değerleri kavanoz etiketinde yer alır.\n\nSaklama: Açıldıktan sonra serin yerde, ağzı kapalı saklayınız.",
       "gorsel": "img/urunler/kakaolu-findik-kremasi-320.jpg",
       "shopier_link": "https://www.shopier.com/catonut/52544685",
       "stokta": true,
-      "one_cikan": true
+      "one_cikan": true,
+      "sss": [
+        [
+          "Kakaolu fındık kremasında fındık oranı ne kadar?",
+          "Kremamızın %40’ı fındıktır."
+        ],
+        [
+          "Kakaolu fındık kreması ile fındık ezmesi arasındaki fark nedir?",
+          "Kakaolu krema fındık ve kakaoyla hazırlanan tatlı bir kahvaltılıktır. Fındık ezmemiz ise %85 fındık oranıyla fındığın kendi tadını öne çıkarır."
+        ],
+        [
+          "Nerede üretiliyor?",
+          "Terme’de (Samsun), Ünye Tarım tesisinde Çatonut adına üretilir."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Satın Al” düğmesiyle Shopier’deki ürün sayfasına gidip kart ile güvenli ödeme yapabilirsiniz. Siparişiniz DHL ile gönderilir."
+        ]
+      ]
     }
   ]
 }
