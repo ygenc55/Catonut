@@ -151,5 +151,29 @@ writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 ${urls.map(u => `  <url><loc>${SITE}${u.loc}</loc><lastmod>${today}</lastmod><priority>${u.pri}</priority>${u.img ? `<image:image><image:loc>${esc(u.img)}</image:loc></image:image>` : ''}</url>`).join('\n')}
 </urlset>
 `);
+// --- Google Merchant Center ürün feed'i ---
+const gcat = { 'findik': 'Food, Beverages & Tobacco > Food Items > Nuts & Seeds',
+  'findik-ezmesi': 'Food, Beverages & Tobacco > Food Items > Condiments & Sauces > Nut Butters',
+  'kakaolu-findik-kremasi': 'Food, Beverages & Tobacco > Food Items > Condiments & Sauces > Nut Butters' };
+const strip = t => String(t || '').replace(/\s+/g, ' ').trim();
+writeFileSync('google-urunler.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0"><channel>
+<title>Çatonut</title><link>${SITE}/</link><description>Çatonut ürünleri</description>
+${all.map(p => `<item>
+<g:id>${esc(p.kod)}</g:id>
+<title>${esc(p.baslik || p.ad)}</title>
+<description>${esc(clip(strip(p.aciklama || p.kisa), 4900))}</description>
+<link>${SITE}/urun/${esc(p.kod)}.html</link>
+<g:image_link>${esc(abs(p.gorsel))}</g:image_link>
+<g:availability>${p.stokta ? 'in_stock' : 'out_of_stock'}</g:availability>
+<g:price>${Number(p.fiyat).toFixed(2)} TRY</g:price>
+<g:brand>Çatonut</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>${esc(gcat[p.kategori] || 'Food, Beverages & Tobacco > Food Items')}</g:google_product_category>
+<g:product_type>${esc((cats.find(c => c.kod === p.kategori) || {}).ad || '')}</g:product_type>
+</item>`).join('\n')}
+</channel></rss>
+`);
 writeFileSync('robots.txt', `User-agent: *\nAllow: /\nDisallow: /ara.html\n\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`Tamam: ${urls.length} adres sitemap'te (${all.length} ürün, ${cats.length} kategori).`);
