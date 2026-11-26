@@ -12,3 +12,11 @@
    - `shopier_link`: Shopier'deki ürün sayfasının linki
    - `stokta`: `true` / `false`, `one_cikan`: ana sayfada öne çıksın mı
 3. "Commit changes" deyin. 1-2 dakika içinde site güncellenir.
+
+## SEO (otomatik)
+`urunler.json` her değiştiğinde GitHub Action (`.github/workflows/seo.yml`) çalışır ve:
+- her ürün için `urun/<kod>.html`, her kategori için `kategori/<kod>.html` sayfası üretir,
+- sayfa içeriğini HTML'e gömer (Google JavaScript beklemeden metni görür),
+- başlık, açıklama, canonical, Open Graph ve ürün şeması (fiyat, stok) ekler,
+- `sitemap.xml` ve `robots.txt` dosyalarını yeniler.
+Elle çalıştırmak için: `npm i jsdom@24 --no-save && node scripts/seo-build.mjs`

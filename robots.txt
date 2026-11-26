@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /ara.html
+
+Sitemap: https://www.catonut.com/sitemap.xml
