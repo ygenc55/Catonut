@@ -123,10 +123,36 @@
   ],
   "yorumlar": [
     {
+      "kullanici": "melo_daym",
+      "metin": "Afiyet olsun tadını bende çok beğendim",
+      "kaynak": "Instagram yorumu"
+    },
+    {
+      "kullanici": "thedenizcee_blog",
+      "metin": "…tavsiye ederim bu arada harika tatlar",
+      "gorsel": "img/yorumlar/thedenizcee-blog.jpg",
+      "kaynak": "Instagram yorumu"
+    },
+    {
+      "kullanici": "daire.oniki",
+      "metin": "yeni favorimiz oldu bile … afiyet olsun aşkıııım",
+      "kaynak": "Instagram yorumu"
+    },
+    {
       "kullanici": "dyt.hilsu",
       "metin": "…Gerçekten denemek için sabırsızlanıyorum. Teşekkür ederim.",
       "gorsel": "img/yorumlar/dyt-hilsu.jpg",
       "kaynak": "Instagram hikâyesi"
+    },
+    {
+      "kullanici": "umranca.beauty",
+      "metin": "fındık oranı ilgimi çekti, kahvaltıda fındık ezmesine bayılırım",
+      "kaynak": "Instagram yorumu"
+    },
+    {
+      "kullanici": "suhedatopaloz",
+      "metin": "Tadını merak ettim harika görünüyor",
+      "kaynak": "Instagram yorumu"
     }
   ]
 }
