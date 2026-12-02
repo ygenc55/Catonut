@@ -14,7 +14,7 @@
   let data;
   try { data = await (await fetch('/urunler.json', { cache: 'no-cache' })).json(); }
   catch (e) { main.innerHTML = '<section class="wrap"><p class="alert">Ürünler yüklenemedi, sayfayı yenileyin.</p></section>'; return; }
-  const s = data.ayarlar || {}, cats = data.kategoriler || [], all = data.urunler || [];
+  const s = data.ayarlar || {}, cats = data.kategoriler || [], all = data.urunler || [], yorumlar = data.yorumlar || [];
   const catName = k => (cats.find(c => c.kod === k) || {}).ad || '';
 
   const logo = `<a class="logo" href="./" aria-label="Çatonut ana sayfa"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path d="M20 5c-9 0-15 7-15 16 0 8 7 14 15 14s15-6 15-14C35 12 29 5 20 5z" fill="#a0612f"/><path d="M6 17c4-6 9-8 14-8s10 2 14 8c-4-2-9-3-14-3S10 15 6 17z" fill="#5a3418"/><path d="M20 3v6" stroke="#5a3418" stroke-width="3" stroke-linecap="round"/><ellipse cx="14" cy="24" rx="3.5" ry="2.2" fill="#ffffff40"/></svg><span>ÇATO<b>NUT</b></span></a>`;
@@ -50,6 +50,7 @@
 <section class="story"><div class="wrap story-row"><div class="story-badge">Örencik<br>Fındığından</div><div><span class="eyebrow">Hikâyemiz</span><h2>Adı Çağatay’dan, lezzeti Terme fındığından</h2><p>Fındığın başkenti Terme’nin bereketli topraklarında yetişen titizlikle seçilmiş fındıkları, özenle hazırladığımız lezzetlerle buluşturuyoruz. Her kavanozda Çağatay’ın adını, Karadeniz’in fındık kokusunu ve ailemizden gelen sevgiyi yaşatıyoruz. Amacımız; doğallıktan ödün vermeden, kendi tarlamızdaki emeği hiçbir aracı olmadan doğrudan sofranıza ulaştırmak.</p></div></div></section>
 <section class="wrap"><h2 class="sec-title">Kategoriler</h2><div class="cats">${cats.map(c => `<a class="cat" href="kategori/${esc(c.kod)}.html"><img src="${esc(img(c.kod))}" alt="" loading="lazy"><span>${esc(c.ad)}</span></a>`).join('')}</div></section>
 <section class="wrap"><h2 class="sec-title">Öne Çıkan Ürünler</h2>${grid(all.filter(p => p.one_cikan))}</section>
+${yorumlar.length ? `<section class="wrap" id="yorumlar"><h2 class="sec-title">Müşterilerimiz ne diyor?</h2><div class="reviews">${yorumlar.map(y => `<figure class="review">${y.gorsel ? `<img src="${esc(y.gorsel)}" alt="@${esc(y.kullanici)} kullanıcısının paylaştığı Çatonut ürünleri" loading="lazy">` : ''}<blockquote>“${esc(y.metin)}”</blockquote><figcaption><b>@${esc(y.kullanici)}</b>${y.kaynak ? ` · ${esc(y.kaynak)}` : ''}</figcaption></figure>`).join('')}</div></section>` : ''}
 <section class="wrap" id="urunler"><h2 class="sec-title">Tüm Ürünler</h2>${grid(all)}</section>`;
     const sl = [...main.querySelectorAll('.bn-slides > a')], dots = [...main.querySelectorAll('.bn-dots button')];
     let cur = 0; const show = i => { cur = i; sl.forEach((a, j) => a.classList.toggle('on', j === i)); dots.forEach((d, j) => d.classList.toggle('on', j === i)); };

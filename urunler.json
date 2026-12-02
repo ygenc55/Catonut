@@ -120,5 +120,13 @@
         ]
       ]
     }
+  ],
+  "yorumlar": [
+    {
+      "kullanici": "dyt.hilsu",
+      "metin": "…Gerçekten denemek için sabırsızlanıyorum. Teşekkür ederim.",
+      "gorsel": "img/yorumlar/dyt-hilsu.jpg",
+      "kaynak": "Instagram hikâyesi"
+    }
   ]
 }
