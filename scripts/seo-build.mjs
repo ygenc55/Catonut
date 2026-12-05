@@ -21,11 +21,12 @@ const org = { '@type': 'Organization', name: 'Çatonut', url: SITE + '/', email:
   sameAs: [s.instagram, s.facebook, s.shopier_magaza].filter(Boolean) };
 
 // <!--seo--> ... <!--/seo--> bloğu her derlemede yeniden yazılır
-function seoHead({ title, desc, path, image, type = 'website', noindex = false, schema = [] }) {
+function seoHead({ title, desc, keywords = '', path, image, type = 'website', noindex = false, schema = [] }) {
   const url = SITE + path;
   const tags = [
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(desc)}">`,
+    keywords ? `<meta name="keywords" content="${esc(keywords)}">` : '',
     noindex ? '<meta name="robots" content="noindex,follow">' : `<link rel="canonical" href="${url}">`,
     `<meta property="og:site_name" content="Çatonut">`,
     `<meta property="og:locale" content="tr_TR">`,
@@ -77,7 +78,8 @@ const urls = [];
 const minPrice = Math.min(...all.map(p => p.fiyat));
 const pages = {
   'index.html': { path: '/', title: 'Yağlı Fındık, Fındık Ezmesi ve Kakaolu Fındık Kreması | Çatonut',
-    desc: clip(`Terme'nin yağlı fındığından siparişe göre kavrulan iç fındık, %85 fındıklı fındık ezmesi ve kakaolu fındık kreması. Shopier güvencesiyle öde, DHL ile kapına gelsin.`),
+    desc: clip(`Terme'nin yağlı fındığından siparişe göre kavrulan iç fındık, %85 fındıklı fındık ezmesi ve kakaolu fındık kreması. Shopier güvencesiyle öde, DHL ile kapına gelsin. Yılbaşı paketi ve hediyelik kutu seçeneklerini keşfedin.`),
+    keywords: 'yılbaşı paketi, yılbaşı hediyesi, yılbaşı hediye kutusu, fındık hediyesi, kurumsal hediye, fındık ezmesi, kakaolu fındık kreması, kavrulmuş iç fındık',
     schema: [{ '@context': 'https://schema.org', ...org }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Çatonut', url: SITE + '/',
       potentialAction: { '@type': 'SearchAction', target: SITE + '/ara.html?q={q}', 'query-input': 'required name=q' } }] },
   'hakkimizda.html': { path: '/hakkimizda.html', title: 'Hikâyemiz | Çatonut',
@@ -113,8 +115,16 @@ const tpl = (page, kod) => readFileSync('urun.html', 'utf8')
 for (const d of ['urun', 'kategori']) if (existsSync(d)) rmSync(d, { recursive: true });
 for (const p of all) {
   const path = `/urun/${p.kod}.html`, cat = cats.find(c => c.kod === p.kategori) || {};
-  const title = `${p.baslik || p.ad} | Çatonut`;
-  const desc = clip(`${p.kisa} ${String(p.aciklama || '').split('\n')[0]}`);
+  const isYilbasi = p.kategori === 'yilbasi-paketi' || p.kod === 'yilbasi-paketi';
+  const title = isYilbasi
+    ? 'Yılbaşı Paketi – 3 Ürünlü Fındık Hediyelik Kutu | Çatonut'
+    : `${p.baslik || p.ad} | Çatonut`;
+  const desc = isYilbasi
+    ? clip('Yılbaşı paketi: %85 fındık ezmesi, kakaolu fındık kreması ve kavrulmuş iç fındık tek kutuda. Yılbaşı hediyesi ve kurumsal hediye için özel paket.')
+    : clip(`${p.kisa} ${String(p.aciklama || '').split("\n")[0]}`);
+  const keywords = isYilbasi
+    ? 'yılbaşı paketi, yılbaşı hediyesi, yılbaşı hediye kutusu, fındık hediyesi, kurumsal hediye, fındık krokan, fındıklı çikolata'
+    : '';
   const schema = [{ '@context': 'https://schema.org', '@type': 'Product', name: p.baslik || p.ad, description: clip(p.aciklama || p.kisa, 500),
       image: [abs(p.gorsel)], sku: p.kod, brand: { '@type': 'Brand', name: 'Çatonut' }, category: cat.ad,
       offers: { '@type': 'Offer', url: SITE + path, priceCurrency: 'TRY', price: Number(p.fiyat).toFixed(2), itemCondition: 'https://schema.org/NewCondition',
@@ -125,7 +135,7 @@ for (const p of all) {
       { '@type': 'ListItem', position: 3, name: p.ad, item: SITE + path }] }];
   if ((p.sss || []).length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
     mainEntity: p.sss.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
-  let html = setHead(tpl('urun', p.kod), seoHead({ title, desc, path, image: p.gorsel, type: 'product', schema }), true);
+  let html = setHead(tpl('urun', p.kod), seoHead({ title, desc, keywords, path, image: p.gorsel, type: 'product', schema }), true);
   write(path.slice(1), await prerender(html, path));
   urls.push({ loc: path, pri: '0.9', img: abs(p.gorsel) });
   for (const old of p.eski_kodlar || []) write(`urun/${old}.html`, `<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>${esc(p.ad)} | Çatonut</title>
@@ -137,10 +147,17 @@ for (const p of all) {
 // --- Kategori sayfaları ---
 for (const c of cats) {
   const path = `/kategori/${c.kod}.html`, ps = all.filter(p => p.kategori === c.kod);
-  const desc = clip(c.aciklama || `Çatonut ${c.ad}: ${ps.map(p => p.ad).join(', ') || 'yakında'}. Terme'nin yağlı fındığından, Shopier güvencesiyle sipariş verin.`);
+  const isYilbasiCategory = c.kod === 'yilbasi-paketi';
+  const desc = isYilbasiCategory
+    ? clip('Yılbaşı paketi kategorisi: 3 ürünlü hediyelik kutu, 999 TL kampanya fiyatı (eski fiyat 1098 TL). Yılbaşı hediyesi ve kurumsal hediye için ideal seçenek.')
+    : clip(c.aciklama || `Çatonut ${c.ad}: ${ps.map(p => p.ad).join(', ') || 'yakında'}. Terme\'nin yağlı fındığından, Shopier güvencesiyle sipariş verin.`);
+  const title = isYilbasiCategory ? 'Yılbaşı Paketi ve Yılbaşı Hediyesi | Çatonut' : `${c.ad} | Çatonut`;
+  const keywords = isYilbasiCategory
+    ? 'yılbaşı paketi, yılbaşı hediyesi, yılbaşı hediye kutusu, fındık hediyesi, kurumsal hediye, fındık krokan, fındıklı çikolata'
+    : '';
   const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: c.ad,
     itemListElement: ps.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/urun/${p.kod}.html`, name: p.ad })) }];
-  let html = setHead(tpl('kategori', c.kod), seoHead({ title: `${c.ad} | Çatonut`, desc, path, image: (ps[0] || {}).gorsel, schema }), true);
+  let html = setHead(tpl('kategori', c.kod), seoHead({ title, desc, keywords, path, image: (ps[0] || {}).gorsel, schema }), true);
   write(path.slice(1), await prerender(html, path));
   urls.push({ loc: path, pri: '0.7' });
 }
