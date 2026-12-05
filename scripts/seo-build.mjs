@@ -80,7 +80,7 @@ const minPrice = Math.min(...all.map(p => p.fiyat));
 const pages = {
   'index.html': { path: '/', title: 'Fındık Ezmesi, Yağlı Fındık ve Kakaolu Fındık Kreması | Çatonut',
     desc: clip(`Terme'nin yağlı fındığından hazırlanan %85 fındıklı fındık ezmesi (findik ezme), taze kavrulmuş iç fındık ve kakaolu fındık kreması. Shopier güvencesiyle sipariş verin.`),
-    keywords: 'fındık ezmesi, findik ezme, fındık ezmesi fiyat, fındık ezmesi fiyatı, fındık ezmesi satın al, şekersiz fındık ezmesi, doğal fındık ezmesi, %85 fındık ezmesi, yağlı fındık',
+    keywords: 'fındık ezmesi, findik ezme, fındık ezmesi fiyat, fındık ezmesi satın al, şekersiz fındık ezmesi, %85 fındık ezmesi, kakaolu fındık kreması, fındık kreması, kavrulmuş fındık, kavrulmuş iç fındık, iç fındık fiyatları, terme fındık, yağlı fındık',
     schema: [{ '@context': 'https://schema.org', ...org }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Çatonut', url: SITE + '/',
       potentialAction: { '@type': 'SearchAction', target: SITE + '/ara.html?q={q}', 'query-input': 'required name=q' } }] },
   'hakkimizda.html': { path: '/hakkimizda.html', title: 'Hikâyemiz | Çatonut',
@@ -118,6 +118,13 @@ const tpl = (page, kod) => readFileSync('urun.html', 'utf8')
   .replace(/<body data-page="[^"]*"[^>]*>/, `<body data-page="${page}" data-kod="${esc(kod)}">`)
   .replace(/href="css\//g, 'href="/css/').replace(/src="js\//g, 'src="/js/');
 
+// Kategori bazlı popüler arama etiketleri (Google otomatik tamamlama önerilerinden, yalnızca satılan ürünler için)
+const KEYWORDS = {
+  'findik-ezmesi': 'fındık ezmesi, findik ezme, fındık ezmesi satın al, fındık ezmesi fiyat, fındık ezmesi fiyatı, şekersiz fındık ezmesi, %85 fındık ezmesi, doğal fındık ezmesi, fındık ezmesi kalori',
+  'kakaolu-findik-kremasi': 'kakaolu fındık kreması, kakaolu findik kremasi, fındık kreması, kakaolu fındık kreması fiyatları, kakaolu fındık kreması markaları, kakaolu fındık kreması en iyisi, fındık kreması satın al, kakaolu fındık kreması faydaları',
+  'findik': 'kavrulmuş fındık, kavrulmus findik, kavrulmuş iç fındık, iç fındık, kavrulmuş fındık fiyatı, kavrulmuş fındık kilosu, iç fındık fiyatları, kavrulmuş fındık içi fiyatları, terme fındık, yağlı fındık',
+};
+
 // --- Ürün sayfaları ---
 for (const d of ['urun', 'kategori']) if (existsSync(d)) rmSync(d, { recursive: true });
 for (const p of all) {
@@ -127,9 +134,7 @@ for (const p of all) {
     ? `${p.baslik || p.ad} | Fındık Ezmesi (Findik Ezme) | Çatonut`
     : `${p.baslik || p.ad} | Çatonut`;
   const desc = clip(`${p.kisa} ${String(p.aciklama || '').split('\n')[0]}${isFindikEzme ? ' Doğal fındık ezmesi (findik ezme) arayanlar için yoğun kıvamlı seçenek.' : ''}`);
-  const keywords = isFindikEzme
-    ? 'fındık ezmesi, findik ezme, fındık ezmesi satın al, fındık ezmesi fiyat, fındık ezmesi fiyatı, şekersiz fındık ezmesi, %85 fındık ezmesi, doğal fındık ezmesi, fındık ezmesi kalori'
-    : '';
+  const keywords = KEYWORDS[isFindikEzme ? 'findik-ezmesi' : p.kategori] || '';
   const schema = [{ '@context': 'https://schema.org', '@type': 'Product', name: p.baslik || p.ad, description: clip(p.aciklama || p.kisa, 500),
       image: [abs(p.gorsel)], sku: p.kod, brand: { '@type': 'Brand', name: 'Çatonut' }, category: cat.ad,
       offers: { '@type': 'Offer', url: SITE + path, priceCurrency: 'TRY', price: Number(p.fiyat).toFixed(2), itemCondition: 'https://schema.org/NewCondition',
@@ -156,9 +161,7 @@ for (const c of cats) {
   const descBase = c.aciklama || `Çatonut ${c.ad}: ${ps.map(p => p.ad).join(', ') || 'yakında'}. Terme'nin yağlı fındığından, Shopier güvencesiyle sipariş verin.`;
   const desc = clip(descBase + (isFindikEzmesiCategory ? ' Fındık ezmesi (findik ezme) arayanlar için %85 fındıklı seçenekleri inceleyin.' : ''));
   const title = isFindikEzmesiCategory ? 'Fındık Ezmesi (Findik Ezme) | Çatonut' : `${c.ad} | Çatonut`;
-  const keywords = isFindikEzmesiCategory
-    ? 'fındık ezmesi, findik ezme, fındık ezmesi satın al, fındık ezmesi fiyat, fındık ezmesi fiyatı, şekersiz fındık ezmesi, doğal fındık ezmesi, %85 fındık ezmesi, fındık ezmesi kalori'
-    : '';
+  const keywords = KEYWORDS[c.kod] || '';
   const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: c.ad,
     itemListElement: ps.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/urun/${p.kod}.html`, name: p.ad })) }];
   let html = setHead(tpl('kategori', c.kod), seoHead({ title, desc, path, image: (ps[0] || {}).gorsel, schema, keywords }), true);
