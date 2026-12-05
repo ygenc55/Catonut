@@ -117,13 +117,13 @@ for (const p of all) {
   const path = `/urun/${p.kod}.html`, cat = cats.find(c => c.kod === p.kategori) || {};
   const isYilbasi = p.kategori === 'yilbasi-paketi' || p.kod === 'yilbasi-paketi';
   const title = isYilbasi
-    ? 'Yılbaşı Paketi – 3 Ürünlü Fındık Hediyelik Kutu | Çatonut'
+    ? 'Yılbaşı Paketi – Kavrulmuş Fındık, Çiğ İç Fındık ve Krokan | Çatonut'
     : `${p.baslik || p.ad} | Çatonut`;
   const desc = isYilbasi
-    ? clip('Yılbaşı paketi: %85 fındık ezmesi, kakaolu fındık kreması ve kavrulmuş iç fındık tek kutuda. Yılbaşı hediyesi ve kurumsal hediye için özel paket.')
+    ? clip('Yılbaşı paketi: 250 g kavrulmuş iç fındık, 250 g çiğ iç fındık ve 250 g fındık krokan tek kutuda, 650 TL. Yılbaşı hediyesi ve çalışanlarınıza tatlı bir sürpriz için.')
     : clip(`${p.kisa} ${String(p.aciklama || '').split("\n")[0]}`);
   const keywords = isYilbasi
-    ? 'yılbaşı paketi, yılbaşı hediyesi, yılbaşı hediye kutusu, fındık hediyesi, kurumsal hediye, fındık krokan, fındıklı çikolata'
+    ? 'yılbaşı paketi, yilbasi paketi, yılbaşı hediyesi, yılbaşı hediye kutusu, fındık hediyesi, kurumsal hediye, çalışanlara hediye, fındık krokan, krokan nedir, krokan kg fiyatı, çiğ fındık, çiğ iç fındık, çiğ fındık kilosu, kavrulmuş fındık, kavrulmuş iç fındık'
     : '';
   const schema = [{ '@context': 'https://schema.org', '@type': 'Product', name: p.baslik || p.ad, description: clip(p.aciklama || p.kisa, 500),
       image: [abs(p.gorsel)], sku: p.kod, brand: { '@type': 'Brand', name: 'Çatonut' }, category: cat.ad,
@@ -149,11 +149,11 @@ for (const c of cats) {
   const path = `/kategori/${c.kod}.html`, ps = all.filter(p => p.kategori === c.kod);
   const isYilbasiCategory = c.kod === 'yilbasi-paketi';
   const desc = isYilbasiCategory
-    ? clip('Yılbaşı paketi kategorisi: 3 ürünlü hediyelik kutu, 999 TL kampanya fiyatı (eski fiyat 1098 TL). Yılbaşı hediyesi ve kurumsal hediye için ideal seçenek.')
+    ? clip('Yılbaşı paketi: 250 g kavrulmuş iç fındık, 250 g çiğ iç fındık ve 250 g fındık krokan tek kutuda, 650 TL. Yılbaşı hediyesi ve çalışanlarınıza tatlı bir sürpriz için.')
     : clip(c.aciklama || `Çatonut ${c.ad}: ${ps.map(p => p.ad).join(', ') || 'yakında'}. Terme\'nin yağlı fındığından, Shopier güvencesiyle sipariş verin.`);
   const title = isYilbasiCategory ? 'Yılbaşı Paketi ve Yılbaşı Hediyesi | Çatonut' : `${c.ad} | Çatonut`;
   const keywords = isYilbasiCategory
-    ? 'yılbaşı paketi, yılbaşı hediyesi, yılbaşı hediye kutusu, fındık hediyesi, kurumsal hediye, fındık krokan, fındıklı çikolata'
+    ? 'yılbaşı paketi, yilbasi paketi, yılbaşı hediyesi, yılbaşı hediye kutusu, fındık hediyesi, kurumsal hediye, çalışanlara hediye, fındık krokan, krokan nedir, krokan kg fiyatı, çiğ fındık, çiğ iç fındık, çiğ fındık kilosu, kavrulmuş fındık, kavrulmuş iç fındık'
     : '';
   const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: c.ad,
     itemListElement: ps.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/urun/${p.kod}.html`, name: p.ad })) }];
