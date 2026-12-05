@@ -80,19 +80,19 @@ const minPrice = Math.min(...all.map(p => p.fiyat));
 const pages = {
   'index.html': { path: '/', title: 'Fındık Ezmesi, Yağlı Fındık ve Kakaolu Fındık Kreması | Çatonut',
     desc: clip(`Terme'nin yağlı fındığından hazırlanan %85 fındıklı fındık ezmesi (findik ezme), taze kavrulmuş iç fındık ve kakaolu fındık kreması. Shopier güvencesiyle sipariş verin.`),
-    keywords: 'fındık ezmesi, findik ezme, fındık ezmesi fiyatı, doğal fındık ezmesi, yağlı fındık',
+    keywords: 'fındık ezmesi, findik ezme, fındık ezmesi fiyat, fındık ezmesi fiyatı, fındık ezmesi satın al, şekersiz fındık ezmesi, doğal fındık ezmesi, %85 fındık ezmesi, yağlı fındık',
     schema: [{ '@context': 'https://schema.org', ...org }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Çatonut', url: SITE + '/',
       potentialAction: { '@type': 'SearchAction', target: SITE + '/ara.html?q={q}', 'query-input': 'required name=q' } }] },
   'hakkimizda.html': { path: '/hakkimizda.html', title: 'Hikâyemiz | Çatonut',
     desc: 'Adı Çağatay’dan, lezzeti Terme fındığından: Çatonut’un hikâyesi ve kendi tarlamızdan sofranıza aracısız fındık yolculuğu.' },
   'findik-ezmesi-rehberi.html': { path: '/findik-ezmesi-rehberi.html', title: 'Fındık Ezmesi (Findik Ezme) Nedir, Nasıl Tüketilir? | Çatonut Rehber', type: 'article',
     desc: 'Fındık ezmesi (findik ezme) nedir, kakaolu fındık kremasından farkı ne, fındık oranına neden bakılmalı? Tüketim ve saklama önerileriyle kısa rehber.',
-    keywords: 'fındık ezmesi, findik ezme, fındık ezmesi nedir, fındık ezmesi nasıl tüketilir, %85 fındık ezmesi',
+    keywords: 'fındık ezmesi, findik ezme, fındık ezmesi nedir, fındık ezmesi nasıl tüketilir, fındık ezmesi faydaları, fındık ezmesi kalori, şekersiz fındık ezmesi, %85 fındık ezmesi',
     image: (all.find(p => p.kategori === 'findik-ezmesi') || {}).gorsel,
     schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: 'Fındık Ezmesi (Findik Ezme) Nedir, Nasıl Tüketilir?', inLanguage: 'tr',
       author: { '@type': 'Organization', name: 'Çatonut' }, publisher: { '@type': 'Organization', name: 'Çatonut' },
       mainEntityOfPage: SITE + '/findik-ezmesi-rehberi.html',
-      keywords: ['fındık ezmesi', 'findik ezme', 'fındık ezmesi nedir', 'fındık ezmesi nasıl tüketilir'] },
+      keywords: ['fındık ezmesi', 'findik ezme', 'fındık ezmesi nedir', 'fındık ezmesi nasıl tüketilir', 'fındık ezmesi faydaları', 'fındık ezmesi kalori'] },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
       { '@type': 'Question', name: 'Fındık ezmesi ile kakaolu fındık kreması aynı mı?', acceptedAnswer: { '@type': 'Answer', text: 'Hayır. Fındık ezmesinde ana malzeme fındıktır, kakaolu fındık kremasında kakao ve şeker de bulunur.' } },
       { '@type': 'Question', name: 'Fındık ezmesinde yağ ayrışması normal mi?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Fındığın doğal yağı zamanla üste çıkabilir; tüketmeden önce karıştırmanız yeterlidir.' } }
@@ -128,7 +128,7 @@ for (const p of all) {
     : `${p.baslik || p.ad} | Çatonut`;
   const desc = clip(`${p.kisa} ${String(p.aciklama || '').split('\n')[0]}${isFindikEzme ? ' Doğal fındık ezmesi (findik ezme) arayanlar için yoğun kıvamlı seçenek.' : ''}`);
   const keywords = isFindikEzme
-    ? 'fındık ezmesi, findik ezme, %85 fındık ezmesi, doğal fındık ezmesi, fındık ezmesi fiyatı'
+    ? 'fındık ezmesi, findik ezme, fındık ezmesi satın al, fındık ezmesi fiyat, fındık ezmesi fiyatı, şekersiz fındık ezmesi, %85 fındık ezmesi, doğal fındık ezmesi, fındık ezmesi kalori'
     : '';
   const schema = [{ '@context': 'https://schema.org', '@type': 'Product', name: p.baslik || p.ad, description: clip(p.aciklama || p.kisa, 500),
       image: [abs(p.gorsel)], sku: p.kod, brand: { '@type': 'Brand', name: 'Çatonut' }, category: cat.ad,
@@ -157,7 +157,7 @@ for (const c of cats) {
   const desc = clip(descBase + (isFindikEzmesiCategory ? ' Fındık ezmesi (findik ezme) arayanlar için %85 fındıklı seçenekleri inceleyin.' : ''));
   const title = isFindikEzmesiCategory ? 'Fındık Ezmesi (Findik Ezme) | Çatonut' : `${c.ad} | Çatonut`;
   const keywords = isFindikEzmesiCategory
-    ? 'fındık ezmesi, findik ezme, doğal fındık ezmesi, %85 fındık ezmesi, fındık ezmesi fiyatı'
+    ? 'fındık ezmesi, findik ezme, fındık ezmesi satın al, fındık ezmesi fiyat, fındık ezmesi fiyatı, şekersiz fındık ezmesi, doğal fındık ezmesi, %85 fındık ezmesi, fındık ezmesi kalori'
     : '';
   const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: c.ad,
     itemListElement: ps.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/urun/${p.kod}.html`, name: p.ad })) }];
