@@ -1,6 +1,6 @@
 {
   "ayarlar": {
-    "duyuru": "Taze kavrulmuş yağlı fındık, kapınıza kadar!",
+    "duyuru": "Yılbaşı paketi: üç ürün tek kutuda, taze kavrulmuş fındıkla",
     "telefon": "",
     "eposta": "info@catonut.com",
     "instagram": "https://www.instagram.com/catonut_tr/",
@@ -22,6 +22,11 @@
       "ad": "Fındık Ezmesi",
       "kod": "findik-ezmesi",
       "aciklama": "Fındık ezmesi, kavrulmuş fındığın ince çekilmesiyle hazırlanan sürülebilir bir ezmedir. Çatonut Fındık Ezmesi %85 fındık oranıyla fındığın kendi tadını öne çıkarır; Terme’nin yağlı fındığından hazırlanır ve 350 g cam kavanozda gönderilir. Fındık ezmesi hakkında daha fazlası için rehberimize göz atın."
+    },
+    {
+      "ad": "Yılbaşı Paketi",
+      "kod": "yilbasi-paketi",
+      "aciklama": "Çatonut Yılbaşı Paketi, üç ürünümüzü tek hediyelik kutuda bir araya getirir: %85 fındıklı fındık ezmesi 350 g, %40 fındıklı kakaolu fındık kreması 320 g ve kavrulmuş iç fındık 500 g. Terme'de siparişe göre kavrulup hazırlanır, altın kurdeleli kutuda kapınıza gelir. Yılbaşı hediyesi, sevdiklerinize fındık hediyesi ya da iş yerine kurumsal hediye arıyorsanız tek kutuda üç lezzet."
     }
   ],
   "urunler": [
@@ -117,6 +122,39 @@
         [
           "Nasıl sipariş verebilirim?",
           "“Satın Al” düğmesiyle Shopier’deki ürün sayfasına gidip kart ile güvenli ödeme yapabilirsiniz. Siparişiniz DHL ile gönderilir."
+        ]
+      ]
+    },
+    {
+      "kod": "yilbasi-paketi",
+      "ad": "ÇATONUT Yılbaşı Paketi – 3 Ürünlü Hediyelik Kutu",
+      "baslik": "ÇATONUT Yılbaşı Paketi – Fındık Ezmesi, Kakaolu Fındık Kreması ve Kavrulmuş Fındık",
+      "kategori": "yilbasi-paketi",
+      "fiyat": 999,
+      "eski_fiyat": 1098,
+      "kisa": "Fındık ezmesi 350 g, kakaolu fındık kreması 320 g ve kavrulmuş iç fındık 500 g; altın kurdeleli hediyelik kutuda.",
+      "aciklama": "Çatonut Yılbaşı Paketi, en çok sevilen üç ürünümüzü tek kutuda buluşturur. Kutuda %85 fındıklı fındık ezmesi (350 g cam kavanoz), %40 fındıklı kakaolu fındık kreması (320 g cam kavanoz) ve siparişe göre kavrulmuş iç fındık (500 g) yer alır.\n\nFındıklarımız Terme'de, kendi bahçemizden gelen yağlı Karadeniz fındığıdır. Ürünler sipariş sonrası taze kavrulup hazırlanır ve altın kurdeleli, sade tasarımlı hediyelik kutuda gönderilir.\n\nKime hediye edilir?\n– Yılbaşı hediyesi arayanlara.\n– Aile, arkadaş ve iş çevresine fındık hediyesi göndermek isteyenlere.\n– Kahvaltılık ve atıştırmalığı bir arada tutmak isteyenlere.\n\nKutu içeriği sabittir; ürünleri tek tek de sipariş edebilirsiniz. Sipariş sonrası taze kavrulma nedeniyle teslimat 10 gün içinde tamamlanır.\n\nSaklama: Kavanozları açtıktan sonra serin yerde, ağzı kapalı saklayınız. Fındık ezmesinin üstünde zamanla toplanan yağ fındığın kendi yağıdır; kullanmadan önce karıştırmanız yeterlidir.",
+      "gorsel": "img/urunler/yilbasi-paketi.jpg",
+      "shopier_link": "https://www.shopier.com/catonut",
+      "stokta": true,
+      "one_cikan": true,
+      "eski_kodlar": [],
+      "sss": [
+        [
+          "Yılbaşı paketinin içinde neler var?",
+          "%85 fındıklı fındık ezmesi 350 g, %40 fındıklı kakaolu fındık kreması 320 g ve kavrulmuş iç fındık 500 g. Üçü birlikte altın kurdeleli hediyelik kutuda gönderilir."
+        ],
+        [
+          "Yılbaşı paketi ne zaman elimde olur?",
+          "Ürünler sipariş sonrası taze kavrulduğu için teslimat siparişten sonra 10 gün içinde tamamlanır."
+        ],
+        [
+          "Kurumsal veya toplu hediye için sipariş verebilir miyim?",
+          "Evet. Toplu hediye için iletişim sayfamızdan bize yazabilirsiniz; adet ve teslimat adreslerini birlikte planlıyoruz."
+        ],
+        [
+          "Paket içeriğini değiştirebilir miyim?",
+          "Kutu içeriği sabittir. Farklı bir birleşim isterseniz ürünleri tek tek sipariş edebilir veya bize yazabilirsiniz."
         ]
       ]
     }
