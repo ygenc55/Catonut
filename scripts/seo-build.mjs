@@ -21,11 +21,12 @@ const org = { '@type': 'Organization', name: 'Çatonut', url: SITE + '/', email:
   sameAs: [s.instagram, s.facebook, s.shopier_magaza].filter(Boolean) };
 
 // <!--seo--> ... <!--/seo--> bloğu her derlemede yeniden yazılır
-function seoHead({ title, desc, path, image, type = 'website', noindex = false, schema = [] }) {
+function seoHead({ title, desc, path, image, type = 'website', noindex = false, schema = [], keywords = '' }) {
   const url = SITE + path;
   const tags = [
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(desc)}">`,
+    keywords ? `<meta name="keywords" content="${esc(keywords)}">` : '',
     noindex ? '<meta name="robots" content="noindex,follow">' : `<link rel="canonical" href="${url}">`,
     `<meta property="og:site_name" content="Çatonut">`,
     `<meta property="og:locale" content="tr_TR">`,
@@ -36,7 +37,7 @@ function seoHead({ title, desc, path, image, type = 'website', noindex = false, 
     `<meta property="og:image" content="${esc(abs(image || 'img/banner/banner-1.jpg'))}">`,
     `<meta name="twitter:card" content="summary_large_image">`,
     ...schema.map(ld),
-  ];
+  ].filter(Boolean);
   return '<!--seo-->\n' + tags.join('\n') + '\n<!--/seo-->';
 }
 
@@ -45,6 +46,7 @@ function setHead(html, head, base) {
   html = html.replace(/<!--seo-->[\s\S]*?<!--\/seo-->\n?/, '')
     .replace(/<title>[\s\S]*?<\/title>\n?/, '')
     .replace(/<meta name="description"[^>]*>\n?/, '')
+    .replace(/<meta name="keywords"[^>]*>\n?/, '')
     .replace(/<base [^>]*>\n?/, '');
   const b = base ? '<base href="/">\n' : '';
   return html.replace(/(<meta name="viewport"[^>]*>\n)/, `$1${b}${head}\n`);
@@ -76,18 +78,25 @@ const urls = [];
 // --- Kök sayfalar ---
 const minPrice = Math.min(...all.map(p => p.fiyat));
 const pages = {
-  'index.html': { path: '/', title: 'Yağlı Fındık, Fındık Ezmesi ve Kakaolu Fındık Kreması | Çatonut',
-    desc: clip(`Terme'nin yağlı fındığından siparişe göre kavrulan iç fındık, %85 fındıklı fındık ezmesi ve kakaolu fındık kreması. Shopier güvencesiyle öde, DHL ile kapına gelsin.`),
+  'index.html': { path: '/', title: 'Fındık Ezmesi, Yağlı Fındık ve Kakaolu Fındık Kreması | Çatonut',
+    desc: clip(`Terme'nin yağlı fındığından hazırlanan %85 fındıklı fındık ezmesi (findik ezme), taze kavrulmuş iç fındık ve kakaolu fındık kreması. Shopier güvencesiyle sipariş verin.`),
+    keywords: 'fındık ezmesi, findik ezme, fındık ezmesi fiyatı, doğal fındık ezmesi, yağlı fındık',
     schema: [{ '@context': 'https://schema.org', ...org }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Çatonut', url: SITE + '/',
       potentialAction: { '@type': 'SearchAction', target: SITE + '/ara.html?q={q}', 'query-input': 'required name=q' } }] },
   'hakkimizda.html': { path: '/hakkimizda.html', title: 'Hikâyemiz | Çatonut',
     desc: 'Adı Çağatay’dan, lezzeti Terme fındığından: Çatonut’un hikâyesi ve kendi tarlamızdan sofranıza aracısız fındık yolculuğu.' },
-  'findik-ezmesi-rehberi.html': { path: '/findik-ezmesi-rehberi.html', title: 'Fındık Ezmesi Nedir, Nasıl Tüketilir? | Çatonut Rehber', type: 'article',
-    desc: 'Fındık ezmesi nedir, kakaolu fındık kremasından farkı ne, fındık oranına neden bakılmalı? Tüketim ve saklama önerileriyle kısa rehber.',
+  'findik-ezmesi-rehberi.html': { path: '/findik-ezmesi-rehberi.html', title: 'Fındık Ezmesi (Findik Ezme) Nedir, Nasıl Tüketilir? | Çatonut Rehber', type: 'article',
+    desc: 'Fındık ezmesi (findik ezme) nedir, kakaolu fındık kremasından farkı ne, fındık oranına neden bakılmalı? Tüketim ve saklama önerileriyle kısa rehber.',
+    keywords: 'fındık ezmesi, findik ezme, fındık ezmesi nedir, fındık ezmesi nasıl tüketilir, %85 fındık ezmesi',
     image: (all.find(p => p.kategori === 'findik-ezmesi') || {}).gorsel,
-    schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: 'Fındık Ezmesi Nedir, Nasıl Tüketilir?', inLanguage: 'tr',
+    schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: 'Fındık Ezmesi (Findik Ezme) Nedir, Nasıl Tüketilir?', inLanguage: 'tr',
       author: { '@type': 'Organization', name: 'Çatonut' }, publisher: { '@type': 'Organization', name: 'Çatonut' },
-      mainEntityOfPage: SITE + '/findik-ezmesi-rehberi.html' }] },
+      mainEntityOfPage: SITE + '/findik-ezmesi-rehberi.html',
+      keywords: ['fındık ezmesi', 'findik ezme', 'fındık ezmesi nedir', 'fındık ezmesi nasıl tüketilir'] },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
+      { '@type': 'Question', name: 'Fındık ezmesi ile kakaolu fındık kreması aynı mı?', acceptedAnswer: { '@type': 'Answer', text: 'Hayır. Fındık ezmesinde ana malzeme fındıktır, kakaolu fındık kremasında kakao ve şeker de bulunur.' } },
+      { '@type': 'Question', name: 'Fındık ezmesinde yağ ayrışması normal mi?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Fındığın doğal yağı zamanla üste çıkabilir; tüketmeden önce karıştırmanız yeterlidir.' } }
+    ] }] },
   'iletisim.html': { path: '/iletisim.html', title: 'İletişim | Çatonut', desc: `Çatonut ile iletişime geçin: sipariş, toptan alım ve ürün soruları için ${s.eposta || 'bize yazın'}.` },
   'iade.html': { path: '/iade.html', title: 'İade ve Değişim | Çatonut', desc: 'Çatonut iade ve değişim koşulları: 14 gün içinde iade hakkı ve süreç adımları.' },
   'kvkk.html': { path: '/kvkk.html', title: 'KVKK Aydınlatma Metni | Çatonut', desc: 'Çatonut kişisel verilerin korunması (KVKK) aydınlatma metni.' },
@@ -113,8 +122,14 @@ const tpl = (page, kod) => readFileSync('urun.html', 'utf8')
 for (const d of ['urun', 'kategori']) if (existsSync(d)) rmSync(d, { recursive: true });
 for (const p of all) {
   const path = `/urun/${p.kod}.html`, cat = cats.find(c => c.kod === p.kategori) || {};
-  const title = `${p.baslik || p.ad} | Çatonut`;
-  const desc = clip(`${p.kisa} ${String(p.aciklama || '').split('\n')[0]}`);
+  const isFindikEzme = p.kategori === 'findik-ezmesi' || String(p.kod).includes('findik-ezmesi');
+  const title = isFindikEzme
+    ? `${p.baslik || p.ad} | Fındık Ezmesi (Findik Ezme) | Çatonut`
+    : `${p.baslik || p.ad} | Çatonut`;
+  const desc = clip(`${p.kisa} ${String(p.aciklama || '').split('\n')[0]}${isFindikEzme ? ' Doğal fındık ezmesi (findik ezme) arayanlar için yoğun kıvamlı seçenek.' : ''}`);
+  const keywords = isFindikEzme
+    ? 'fındık ezmesi, findik ezme, %85 fındık ezmesi, doğal fındık ezmesi, fındık ezmesi fiyatı'
+    : '';
   const schema = [{ '@context': 'https://schema.org', '@type': 'Product', name: p.baslik || p.ad, description: clip(p.aciklama || p.kisa, 500),
       image: [abs(p.gorsel)], sku: p.kod, brand: { '@type': 'Brand', name: 'Çatonut' }, category: cat.ad,
       offers: { '@type': 'Offer', url: SITE + path, priceCurrency: 'TRY', price: Number(p.fiyat).toFixed(2), itemCondition: 'https://schema.org/NewCondition',
@@ -125,7 +140,7 @@ for (const p of all) {
       { '@type': 'ListItem', position: 3, name: p.ad, item: SITE + path }] }];
   if ((p.sss || []).length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
     mainEntity: p.sss.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
-  let html = setHead(tpl('urun', p.kod), seoHead({ title, desc, path, image: p.gorsel, type: 'product', schema }), true);
+  let html = setHead(tpl('urun', p.kod), seoHead({ title, desc, path, image: p.gorsel, type: 'product', schema, keywords }), true);
   write(path.slice(1), await prerender(html, path));
   urls.push({ loc: path, pri: '0.9', img: abs(p.gorsel) });
   for (const old of p.eski_kodlar || []) write(`urun/${old}.html`, `<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>${esc(p.ad)} | Çatonut</title>
@@ -137,10 +152,16 @@ for (const p of all) {
 // --- Kategori sayfaları ---
 for (const c of cats) {
   const path = `/kategori/${c.kod}.html`, ps = all.filter(p => p.kategori === c.kod);
-  const desc = clip(c.aciklama || `Çatonut ${c.ad}: ${ps.map(p => p.ad).join(', ') || 'yakında'}. Terme'nin yağlı fındığından, Shopier güvencesiyle sipariş verin.`);
+  const isFindikEzmesiCategory = c.kod === 'findik-ezmesi';
+  const descBase = c.aciklama || `Çatonut ${c.ad}: ${ps.map(p => p.ad).join(', ') || 'yakında'}. Terme'nin yağlı fındığından, Shopier güvencesiyle sipariş verin.`;
+  const desc = clip(descBase + (isFindikEzmesiCategory ? ' Fındık ezmesi (findik ezme) arayanlar için %85 fındıklı seçenekleri inceleyin.' : ''));
+  const title = isFindikEzmesiCategory ? 'Fındık Ezmesi (Findik Ezme) | Çatonut' : `${c.ad} | Çatonut`;
+  const keywords = isFindikEzmesiCategory
+    ? 'fındık ezmesi, findik ezme, doğal fındık ezmesi, %85 fındık ezmesi, fındık ezmesi fiyatı'
+    : '';
   const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: c.ad,
     itemListElement: ps.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/urun/${p.kod}.html`, name: p.ad })) }];
-  let html = setHead(tpl('kategori', c.kod), seoHead({ title: `${c.ad} | Çatonut`, desc, path, image: (ps[0] || {}).gorsel, schema }), true);
+  let html = setHead(tpl('kategori', c.kod), seoHead({ title, desc, path, image: (ps[0] || {}).gorsel, schema, keywords }), true);
   write(path.slice(1), await prerender(html, path));
   urls.push({ loc: path, pri: '0.7' });
 }
