@@ -80,3 +80,6 @@ label{display:flex;flex-direction:column;gap:4px;margin-bottom:12px;font-weight:
 @media (max-width:600px){.wa-float span{display:none}.wa-float{padding:14px;border-radius:50%}}
 .wa-kart{display:contents}
 .info-grid.auto{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.how-band{background:linear-gradient(180deg,#fff 0%,var(--sand) 100%);border-top:4px solid #e9c27a;border-bottom:1px solid var(--line);padding:30px 0 34px}.how-band .how{margin:0 auto}.how-head{text-align:center;margin-bottom:22px}.how-head h2{font-size:clamp(28px,3.6vw,40px);margin:8px 0 6px}.how-head .how-lead{margin:0}.how-tag{display:inline-block;background:var(--nut);color:#fff;font-weight:700;font-size:13px;letter-spacing:.5px;text-transform:uppercase;padding:4px 14px;border-radius:20px}.how-band .step{box-shadow:0 6px 18px #5a341814}
+@media (max-width:860px){.head-links{gap:12px;font-size:14px}}
+@media (max-width:600px){.head-links{flex-wrap:wrap;white-space:normal;justify-content:center;gap:6px 14px;margin-left:0;flex-basis:100%;order:2}}
