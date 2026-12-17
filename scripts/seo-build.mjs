@@ -188,8 +188,8 @@ ${all.map(p => `<item>
 <description>${esc(clip(strip(p.aciklama || p.kisa), 4900))}</description>
 <link>${SITE}/urun/${esc(p.kod)}.html</link>
 <g:image_link>${esc(abs(p.gorsel))}</g:image_link>
-<g:availability>${p.stokta ? 'in_stock' : 'out_of_stock'}</g:availability>
-<g:price>${Number(p.fiyat).toFixed(2)} TRY</g:price>
+${(p.ek_gorseller || []).map(g => `<g:additional_image_link>${esc(abs(g))}</g:additional_image_link>\n`).join('')}<g:availability>${p.stokta ? 'in_stock' : 'out_of_stock'}</g:availability>
+${p.eski_fiyat > p.fiyat ? `<g:price>${Number(p.eski_fiyat).toFixed(2)} TRY</g:price>\n<g:sale_price>${Number(p.fiyat).toFixed(2)} TRY</g:sale_price>` : `<g:price>${Number(p.fiyat).toFixed(2)} TRY</g:price>`}
 <g:brand>Çatonut</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
