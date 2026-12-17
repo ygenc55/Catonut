@@ -98,7 +98,7 @@ const pages = {
   'kvkk.html': { path: '/kvkk.html', title: 'KVKK Aydınlatma Metni | Çatonut', desc: 'Çatonut kişisel verilerin korunması (KVKK) aydınlatma metni.' },
   'nasil-siparis-verilir.html': { path: '/nasil-siparis-verilir.html', title: 'Nasıl Sipariş Verilir? | Çatonut',
     desc: 'Çatonut’tan 4 adımda sipariş: ürünü seçin, Satın Al’a dokunun, Shopier güvencesiyle ödeyin, anlaşmalı kargoyla kapınıza gelsin.' },
-  'tesekkurler.html': { path: '/tesekkurler.html', title: 'Teşekkürler | Çatonut', desc: 'Teklif talebiniz bize ulaştı.', noindex: true },
+  'tesekkurler.html': { path: '/tesekkurler.html', title: 'Teşekkürler | Çatonut', desc: 'Mesajınız bize ulaştı.', noindex: true },
   'ara.html': { path: '/ara.html', title: 'Arama | Çatonut', desc: 'Çatonut ürünlerinde arama.', noindex: true },
   'urun.html': { path: '/urun.html', title: 'Ürün | Çatonut', desc: 'Çatonut ürün sayfası.', noindex: true, skipRender: true },
   'kategori.html': { path: '/kategori.html', title: 'Kategori | Çatonut', desc: 'Çatonut ürün kategorisi.', noindex: true, skipRender: true },
