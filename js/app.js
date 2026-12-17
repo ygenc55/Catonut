@@ -80,6 +80,6 @@ ${yorumlar.length ? `<section class="wrap" id="yorumlar"><h2 class="sec-title">M
 ${(p.sss || []).length ? `<div class="pd-desc sss"><h2>Sık Sorulan Sorular</h2>${p.sss.map(([s, c]) => `<h3>${esc(s)}</h3><p>${esc(c)}</p>`).join('')}</div>` : ''}
 ${rel.length ? `<h2 class="sec-title">Benzer Ürünler</h2>${grid(rel)}` : ''}</section>`;
   } else if (page === 'iletisim') {
-    main.querySelector('.iletisim-bilgi').innerHTML = `${s.telefon ? "Telefon: " + esc(s.telefon) + "<br>" : ""}E-posta: ${esc(s.eposta)}`;
+    const ib = main.querySelector('.iletisim-bilgi'); if (ib) ib.innerHTML = `${s.telefon ? "Telefon: " + esc(s.telefon) + "<br>" : ""}E-posta: ${esc(s.eposta)}`;
   }
 })();
