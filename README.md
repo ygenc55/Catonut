@@ -20,3 +20,6 @@
 - başlık, açıklama, canonical, Open Graph ve ürün şeması (fiyat, stok) ekler,
 - `sitemap.xml` ve `robots.txt` dosyalarını yeniler.
 Elle çalıştırmak için: `npm i jsdom@24 --no-save && node scripts/seo-build.mjs`
+
+## WhatsApp düğmesi
+`urunler.json` içinde `"whatsapp": ""` alanına WhatsApp Business numarasını yazın (ör. `"whatsapp": "0532 123 45 67"`) ve kaydedin. Sitenin sağ altında WhatsApp düğmesi, ürün sayfalarında "WhatsApp'tan Sorun" düğmesi ve İletişim sayfasında WhatsApp kartı otomatik çıkar. Boş bırakılırsa hiçbiri görünmez.

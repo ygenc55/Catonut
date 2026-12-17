@@ -52,6 +52,13 @@
     ['ode', 'Güvenle ödeyin', 'Teslimat adresinizi girin, kredi veya banka kartınızla Shopier güvencesiyle ödeyin.'],
     ['kargo', 'Kapınıza gelsin', 'Siparişinizi taze hazırlayıp anlaşmalı kargo firmalarıyla gönderiyoruz; takip bilgisi size iletilir.']
   ].map(([k, b, t], i) => `<div class="step"><div class="step-ico">${ico[k]}<span class="step-no">${i + 1}</span></div><h3>${b}</h3><p>${t}</p></div>`).join('')}</div>`;
+  // WhatsApp: urunler.json > ayarlar.whatsapp doluysa görünür (ör. "0532 123 45 67")
+  const waNo = String(s.whatsapp || '').replace(/\D/g, '').replace(/^0/, '90').replace(/^(?!90)(\d{10})$/, '90$1');
+  const wa = waNo.length >= 11;
+  const waLink = msg => `https://wa.me/${waNo}?text=${encodeURIComponent(msg)}`;
+  const waIco = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.9 11.9 0 004.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>';
+  if (wa) document.body.insertAdjacentHTML('beforeend', `<a class="wa-float" href="${waLink('Merhaba, catonut.com üzerinden yazıyorum.')}" target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın">${waIco}<span>WhatsApp'tan yazın</span></a>`);
+  const wc = document.getElementById('wa-kart'); if (wc) wc.innerHTML = wa ? `<div class="info-card"><h3>WhatsApp</h3><p><a href="${waLink('Merhaba, catonut.com üzerinden yazıyorum.')}" target="_blank" rel="noopener">WhatsApp'tan mesaj gönderin</a></p><p class="muted">Hızlı sorular için</p></div>` : '';
   if (page === 'ana') {
     const img = k => (all.find(p => p.kategori === k) || {}).gorsel || 'img/placeholder.svg';
     const pic = c => esc((all.find(p => p.kod === c) || {}).gorsel || 'img/placeholder.svg');
@@ -88,7 +95,7 @@ ${yorumlar.length ? `<section class="wrap" id="yorumlar"><h2 class="sec-title">M
 <div class="pd-info"><h1>${esc(p.baslik || p.ad)}</h1><p class="lead">${esc(p.kisa)}</p>
 <div class="price big">${p.eski_fiyat ? `<s>${tl(p.eski_fiyat)}</s>` : ''}<b>${tl(p.fiyat)}</b></div>
 <p class="stock ${p.stokta ? 'in' : 'out'}">${p.stokta ? 'Stokta var' : 'Tükendi'}</p>
-<div class="buy">${buyBtn(p, 'big')}</div>
+<div class="buy">${buyBtn(p, 'big')}${wa ? `<a class="btn wa-btn big" href="${waLink('Merhaba, ' + p.ad + ' hakkında bilgi almak istiyorum.')}" target="_blank" rel="noopener">${waIco} WhatsApp'tan Sorun</a>` : ''}</div>
 <ul class="perks"><li>Ödeme Shopier güvencesiyle kredi/banka kartı ile</li><li>Anlaşmalı kargo firmalarıyla güvenli teslimat</li></ul></div></div>
 <div class="pd-desc"><h2>Ürün Açıklaması</h2>${nl2p(p.aciklama)}</div>
 ${(p.sss || []).length ? `<div class="pd-desc sss"><h2>Sık Sorulan Sorular</h2>${p.sss.map(([s, c]) => `<h3>${esc(s)}</h3><p>${esc(c)}</p>`).join('')}</div>` : ''}
