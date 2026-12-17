@@ -78,7 +78,7 @@ const urls = [];
 const minPrice = Math.min(...all.map(p => p.fiyat));
 const pages = {
   'index.html': { path: '/', title: 'Yağlı Fındık, Fındık Ezmesi ve Kakaolu Fındık Kreması | Çatonut',
-    desc: clip(`Terme'nin yağlı fındığından siparişe göre kavrulan iç fındık, %85 fındıklı fındık ezmesi ve kakaolu fındık kreması. Shopier güvencesiyle öde, DHL ile kapına gelsin. Yılbaşı paketi ve hediyelik kutu seçeneklerini keşfedin.`),
+    desc: clip(`Terme'nin yağlı fındığından siparişe göre kavrulan iç fındık, %85 fındıklı fındık ezmesi ve kakaolu fındık kreması. Shopier güvencesiyle öde, anlaşmalı kargoyla güvenle kapına gelsin. Yılbaşı paketi ve hediyelik kutu seçeneklerini keşfedin.`),
     keywords: 'yılbaşı paketi, yılbaşı hediyesi, yılbaşı hediye kutusu, fındık hediyesi, kurumsal hediye, fındık ezmesi, kakaolu fındık kreması, kavrulmuş iç fındık',
     schema: [{ '@context': 'https://schema.org', ...org }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Çatonut', url: SITE + '/',
       potentialAction: { '@type': 'SearchAction', target: SITE + '/ara.html?q={q}', 'query-input': 'required name=q' } }] },
