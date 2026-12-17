@@ -96,6 +96,7 @@ const pages = {
   'iletisim.html': { path: '/iletisim.html', title: 'İletişim | Çatonut', desc: `Çatonut ile iletişime geçin: sipariş, toptan alım ve ürün soruları için ${s.eposta || 'bize yazın'}.` },
   'iade.html': { path: '/iade.html', title: 'İade ve Değişim | Çatonut', desc: 'Çatonut iade ve değişim koşulları: 14 gün içinde iade hakkı ve süreç adımları.' },
   'kvkk.html': { path: '/kvkk.html', title: 'KVKK Aydınlatma Metni | Çatonut', desc: 'Çatonut kişisel verilerin korunması (KVKK) aydınlatma metni.' },
+  'tesekkurler.html': { path: '/tesekkurler.html', title: 'Teşekkürler | Çatonut', desc: 'Teklif talebiniz bize ulaştı.', noindex: true },
   'ara.html': { path: '/ara.html', title: 'Arama | Çatonut', desc: 'Çatonut ürünlerinde arama.', noindex: true },
   'urun.html': { path: '/urun.html', title: 'Ürün | Çatonut', desc: 'Çatonut ürün sayfası.', noindex: true, skipRender: true },
   'kategori.html': { path: '/kategori.html', title: 'Kategori | Çatonut', desc: 'Çatonut ürün kategorisi.', noindex: true, skipRender: true },
