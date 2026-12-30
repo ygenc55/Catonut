@@ -118,7 +118,7 @@ ${yorumlar.length ? `<section class="wrap" id="yorumlar"><h2 class="sec-title">M
     setTitle(p.baslik || p.ad);
     const rel = all.filter(x => x.kategori === p.kategori && x.kod !== p.kod).slice(0, 4);
     main.innerHTML = `<section class="wrap"><nav class="crumbs"><a href="./">Ana Sayfa</a> / <a href="kategori/${esc(p.kategori)}.html">${esc(catName(p.kategori))}</a> / ${esc(p.ad)}</nav>
-<div class="pd"><div class="pd-img"><img src="${esc(p.gorsel || 'img/placeholder.svg')}" alt="${esc(p.ad)}"></div>
+<div class="pd"><div class="pd-img"><img src="${esc(p.gorsel || 'img/placeholder.svg')}" alt="${esc(p.ad)}">${p.video ? `<video class="pd-video" src="${esc(p.video)}" poster="${esc(p.gorsel)}" autoplay muted loop playsinline preload="metadata" width="1080" height="1080" aria-label="${esc(p.ad)} videosu"></video>` : ''}</div>
 <div class="pd-info"><h1>${esc(p.baslik || p.ad)}</h1><p class="lead">${esc(p.kisa)}</p>
 <div class="price big">${p.eski_fiyat ? `<s>${tl(p.eski_fiyat)}</s>` : ''}<b>${tl(p.fiyat)}</b></div>
 <p class="stock ${p.stokta ? 'in' : 'out'}">${p.stokta ? 'Stokta var' : 'Tükendi'}</p>
