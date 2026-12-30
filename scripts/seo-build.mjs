@@ -18,7 +18,7 @@ const abs = p => /^https?:/.test(p) ? p : SITE + '/' + String(p || 'img/placehol
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 
 const org = { '@type': 'Organization', name: 'Çatonut', url: SITE + '/', email: s.eposta || undefined,
-  sameAs: [s.instagram, s.facebook, s.shopier_magaza].filter(Boolean) };
+  sameAs: [s.instagram, s.facebook, s.shopier_magaza, s.trendyol_magaza].filter(Boolean) };
 
 // <!--seo--> ... <!--/seo--> bloğu her derlemede yeniden yazılır
 function seoHead({ title, desc, keywords = '', path, image, type = 'website', noindex = false, schema = [] }) {
