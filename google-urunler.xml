@@ -64,4 +64,38 @@
 <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items</g:google_product_category>
 <g:product_type>Yılbaşı Paketi</g:product_type>
 </item>
+<item>
+<g:id>uclu-paket</g:id>
+<title>ÇATONUT 3&#39;lü Paket – Fındık Ezmesi, Kakaolu Fındık Kreması ve Kavrulmuş Fındık</title>
+<description>Çatonut 3&#39;lü Paket, üç ürünümüzü tek siparişte bir araya getirir. Paket içeriği: – %85 fındıklı fındık ezmesi, 350 g cam kavanoz (1 adet) – %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (1 adet) – Kavrulmuş iç fındık, 500 g (1 adet) Fındık ezmesi içindekiler: fındık (%85), pancar şekeri. Kakaolu krema içindekiler: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini. Kavrulmuş iç fındık: %100 fındık. Alerjen: Fındık ve süt içerir. Saklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.</description>
+<link>https://www.catonut.com/urun/uclu-paket.html</link>
+<g:image_link>https://www.catonut.com/img/urunler/uclu-paket.jpg</g:image_link>
+<g:additional_image_link>https://www.catonut.com/img/urunler/findik-ezmesi-350g.jpg</g:additional_image_link>
+<g:additional_image_link>https://www.catonut.com/img/urunler/kakaolu-findik-kremasi-320.jpg</g:additional_image_link>
+<g:additional_image_link>https://www.catonut.com/img/urunler/kavrulmus-ic-findik-500g-paket.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>999.00 TRY</g:price>
+<g:brand>Çatonut</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items</g:google_product_category>
+<g:product_type>Fındık Setleri</g:product_type>
+</item>
+<item>
+<g:id>besli-set</g:id>
+<title>ÇATONUT 5&#39;li Set – Fındık Ezmesi, Krema, Kavrulmuş ve Naturel Fındık, Krokan</title>
+<description>Çatonut 5&#39;li Set, ürün ailemizi tek siparişte bir araya getirir. Set içeriği: – %85 fındıklı fındık ezmesi, 350 g cam kavanoz (1 adet) – %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (1 adet) – Kavrulmuş iç fındık, 500 g (1 adet) – Naturel fındık, 500 g (1 adet) – Fındık krokanı, 400 g (1 adet) Fındık ezmesi içindekiler: fındık (%85), pancar şekeri. Kakaolu krema içindekiler: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini. Kavrulmuş iç fındık: %100 fındık. Naturel fındık: %100 fındık. Krokan içindekiler: fındık, pancar şekeri. Alerjen: Fındık ve süt içerir. Saklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.</description>
+<link>https://www.catonut.com/urun/besli-set.html</link>
+<g:image_link>https://www.catonut.com/img/urunler/besli-set.jpg</g:image_link>
+<g:additional_image_link>https://www.catonut.com/img/urunler/findik-ezmesi-350g.jpg</g:additional_image_link>
+<g:additional_image_link>https://www.catonut.com/img/urunler/kakaolu-findik-kremasi-320.jpg</g:additional_image_link>
+<g:additional_image_link>https://www.catonut.com/img/urunler/kavrulmus-ic-findik-500g-paket.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>1700.00 TRY</g:price>
+<g:brand>Çatonut</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items</g:google_product_category>
+<g:product_type>Fındık Setleri</g:product_type>
+</item>
 </channel></rss>

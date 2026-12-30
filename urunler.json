@@ -29,6 +29,11 @@
       "ad": "Yılbaşı Paketi",
       "kod": "yilbasi-paketi",
       "aciklama": "Çatonut Yılbaşı Paketi, üç ürünümüzü tek hediyelik kutuda bir araya getirir: %85 fındıklı fındık ezmesi 350 g, %40 fındıklı kakaolu fındık kreması 320 g ve kavrulmuş iç fındık 500 g. Terme'de siparişe göre kavrulup hazırlanır, altın kurdeleli kutuda kapınıza gelir. Yılbaşı hediyesi, sevdiklerinize fındık hediyesi ya da iş yerine kurumsal hediye arıyorsanız tek kutuda üç lezzet."
+    },
+    {
+      "ad": "Fındık Setleri",
+      "kod": "findik-setleri",
+      "aciklama": "Çatonut fındık setleri, ürünlerimizi tek siparişte bir araya getirir. 3'lü pakette fındık ezmesi, kakaolu fındık kreması ve kavrulmuş iç fındık; 5'li sette bunlara ek olarak naturel fındık ve fındık krokanı yer alır."
     }
   ],
   "urunler": [
@@ -42,7 +47,11 @@
       "kisa": "Yağlı fındık, taze kavrulmuş ve kabuğu soyulmuş.",
       "aciklama": "Çatonut Kavrulmuş İç Fındık, kendi bahçemizden gelen yağlı Karadeniz fındığıdır. En tazesini göndermek için fındıklarımızı siparişe göre kavurup 500 g’lık paketlerde gönderiyoruz.\n\nNasıl tüketilir?\n– Atıştırmalık olarak tek başına.\n– Kahvaltıda, yoğurt ve yulafla.\n– Baklava, kek, kurabiye ve tatlılarda.\n\nSaklama: Serin ve kuru yerde, ağzı kapalı olarak muhafaza ediniz.",
       "gorsel": "img/urunler/kavrulmus-ic-findik-500g-paket.jpg?v=2",
-      "ek_gorseller": ["img/urunler/kavrulmus-ic-findik-500g-tas.jpg", "img/urunler/kavrulmus-ic-findik-500g-masa.jpg", "img/urunler/kavrulmus-ic-findik-500g-ikili.jpg"],
+      "ek_gorseller": [
+        "img/urunler/kavrulmus-ic-findik-500g-tas.jpg",
+        "img/urunler/kavrulmus-ic-findik-500g-masa.jpg",
+        "img/urunler/kavrulmus-ic-findik-500g-ikili.jpg"
+      ],
       "shopier_link": "https://www.shopier.com/catonut/52178205",
       "stokta": true,
       "one_cikan": true,
@@ -71,7 +80,10 @@
       "kisa": "%85 fındık oranıyla, Terme’nin yağlı fındığından yoğun kıvamlı fındık ezmesi. 350 g cam kavanoz.",
       "aciklama": "ÇATONUT Premium Fındık Ezmesi, Terme’de yetişen yağlı Karadeniz fındığının kavrulup ince çekilmesiyle hazırlanır. Ürünün %85’i fındıktır; bu yüzden kıvamı yoğun, fındık aroması belirgindir.\n\nFındık ezmemiz 350 g cam kavanozda kapınıza gelir.\n\nNasıl tüketilir?\n– Kahvaltıda ekmeğe, galetaya ya da krepe sürün.\n– Yulaf lapasına, yoğurda ve smoothie’lere bir kaşık ekleyin.\n– Kek, kurabiye ve tatlılarda fındık aroması için kullanın.\n\nFındık ezmesinin üstünde zamanla yağ toplanabilir; bu fındığın kendi yağıdır. Kullanmadan önce karıştırmanız yeterlidir.\n\nİçindekiler ve besin değerleri kavanoz etiketinde yer alır.\n\nSaklama: Açıldıktan sonra serin yerde, ağzı kapalı saklayınız.",
       "gorsel": "img/urunler/findik-ezmesi-350g.jpg?v=2",
-      "ek_gorseller": ["img/urunler/findik-ezmesi-350g-sunum.jpg", "img/urunler/findik-ezmesi-350g-foto.jpg"],
+      "ek_gorseller": [
+        "img/urunler/findik-ezmesi-350g-sunum.jpg",
+        "img/urunler/findik-ezmesi-350g-foto.jpg"
+      ],
       "shopier_link": "https://www.shopier.com/catonut/52544418",
       "stokta": true,
       "one_cikan": true,
@@ -107,7 +119,9 @@
       "kisa": "%40 fındıklı, kakaolu premium kahvaltılık krema, 320 g cam kavanoz.",
       "aciklama": "ÇATONUT Premium Kakaolu Fındık Kreması, Karadeniz fındığı ve kakaoyla hazırlanan kahvaltılık bir kremadır. Ürünün %40’ı fındıktır; fındık tadı kakaonun altında kaybolmaz.\n\nKremamız 320 g cam kavanozda kapınıza gelir.\n\nNasıl tüketilir?\n– Kahvaltıda ekmeğe, krepe ve pankeke sürün.\n– Kek, kurabiye ve pasta aralarında dolgu olarak kullanın.\n– Meyveyle ya da dondurmanın üstünde deneyin.\n\nİçindekiler ve besin değerleri kavanoz etiketinde yer alır.\n\nSaklama: Açıldıktan sonra serin yerde, ağzı kapalı saklayınız.",
       "gorsel": "img/urunler/kakaolu-findik-kremasi-320.jpg?v=2",
-      "ek_gorseller": ["img/urunler/kakaolu-findik-kremasi-320-sunum.jpg"],
+      "ek_gorseller": [
+        "img/urunler/kakaolu-findik-kremasi-320-sunum.jpg"
+      ],
       "shopier_link": "https://www.shopier.com/catonut/52544685",
       "stokta": true,
       "one_cikan": true,
@@ -140,7 +154,7 @@
       "kisa": "Fındık ezmesi 350 g, kakaolu fındık kreması 320 g ve kavrulmuş iç fındık 500 g; altın kurdeleli hediyelik kutuda.",
       "aciklama": "Çatonut Yılbaşı Paketi, en çok sevilen üç ürünümüzü tek kutuda buluşturur. Kutuda %85 fındıklı fındık ezmesi (350 g cam kavanoz), %40 fındıklı kakaolu fındık kreması (320 g cam kavanoz) ve siparişe göre kavrulmuş iç fındık (500 g) yer alır.\n\nFındıklarımız Terme'de, kendi bahçemizden gelen yağlı Karadeniz fındığıdır. Ürünler sipariş sonrası taze kavrulup hazırlanır ve altın kurdeleli, sade tasarımlı hediyelik kutuda gönderilir.\n\nKime hediye edilir?\n– Yılbaşı hediyesi arayanlara.\n– Aile, arkadaş ve iş çevresine fındık hediyesi göndermek isteyenlere.\n– Kahvaltılık ve atıştırmalığı bir arada tutmak isteyenlere.\n\nKutu içeriği sabittir; ürünleri tek tek de sipariş edebilirsiniz. Sipariş sonrası taze kavrulma nedeniyle teslimat 10 gün içinde tamamlanır.\n\nSaklama: Kavanozları açtıktan sonra serin yerde, ağzı kapalı saklayınız. Fındık ezmesinin üstünde zamanla toplanan yağ fındığın kendi yağıdır; kullanmadan önce karıştırmanız yeterlidir.",
       "gorsel": "img/urunler/yilbasi-paketi.jpg",
-      "shopier_link": "https://www.shopier.com/catonut",
+      "shopier_link": "https://www.shopier.com/catonut/53847226",
       "stokta": true,
       "one_cikan": true,
       "eski_kodlar": [],
@@ -160,6 +174,64 @@
         [
           "Paket içeriğini değiştirebilir miyim?",
           "Kutu içeriği sabittir. Farklı bir birleşim isterseniz ürünleri tek tek sipariş edebilir veya bize yazabilirsiniz."
+        ]
+      ]
+    },
+    {
+      "kod": "uclu-paket",
+      "ad": "ÇATONUT 3'lü Paket: Ezme, Krema ve Kavrulmuş Fındık",
+      "baslik": "ÇATONUT 3'lü Paket – Fındık Ezmesi, Kakaolu Fındık Kreması ve Kavrulmuş Fındık",
+      "kategori": "findik-setleri",
+      "fiyat": 999,
+      "eski_fiyat": null,
+      "kisa": "Fındık ezmesi 350 g, kakaolu fındık kreması 320 g ve kavrulmuş iç fındık 500 g bir arada.",
+      "aciklama": "Çatonut 3'lü Paket, üç ürünümüzü tek siparişte bir araya getirir.\n\nPaket içeriği:\n– %85 fındıklı fındık ezmesi, 350 g cam kavanoz (1 adet)\n– %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (1 adet)\n– Kavrulmuş iç fındık, 500 g (1 adet)\n\nFındık ezmesi içindekiler: fındık (%85), pancar şekeri.\nKakaolu krema içindekiler: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini.\nKavrulmuş iç fındık: %100 fındık.\n\nAlerjen: Fındık ve süt içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/uclu-paket.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-ezmesi-350g.jpg",
+        "img/urunler/kakaolu-findik-kremasi-320.jpg",
+        "img/urunler/kavrulmus-ic-findik-500g-paket.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": true,
+      "sss": [
+        [
+          "3'lü paketin içinde neler var?",
+          "%85 fındıklı fındık ezmesi 350 g, %40 fındıklı kakaolu fındık kreması 320 g ve kavrulmuş iç fındık 500 g; her birinden 1 adet."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Satın Al” düğmesiyle Shopier’deki ürün sayfasına gidip kart ile güvenli ödeme yapabilirsiniz. Siparişiniz anlaşmalı kargo firmalarıyla güvenli bir şekilde gönderilir."
+        ]
+      ]
+    },
+    {
+      "kod": "besli-set",
+      "ad": "ÇATONUT 5'li Set: Ezme, Krema, İki Çeşit Fındık ve Krokan",
+      "baslik": "ÇATONUT 5'li Set – Fındık Ezmesi, Krema, Kavrulmuş ve Naturel Fındık, Krokan",
+      "kategori": "findik-setleri",
+      "fiyat": 1700,
+      "eski_fiyat": null,
+      "kisa": "Fındık ezmesi, kakaolu fındık kreması, kavrulmuş fındık, naturel fındık ve fındık krokanı tek sette.",
+      "aciklama": "Çatonut 5'li Set, ürün ailemizi tek siparişte bir araya getirir.\n\nSet içeriği:\n– %85 fındıklı fındık ezmesi, 350 g cam kavanoz (1 adet)\n– %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (1 adet)\n– Kavrulmuş iç fındık, 500 g (1 adet)\n– Naturel fındık, 500 g (1 adet)\n– Fındık krokanı, 400 g (1 adet)\n\nFındık ezmesi içindekiler: fındık (%85), pancar şekeri.\nKakaolu krema içindekiler: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini.\nKavrulmuş iç fındık: %100 fındık.\nNaturel fındık: %100 fındık.\nKrokan içindekiler: fındık, pancar şekeri.\n\nAlerjen: Fındık ve süt içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/besli-set.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-ezmesi-350g.jpg",
+        "img/urunler/kakaolu-findik-kremasi-320.jpg",
+        "img/urunler/kavrulmus-ic-findik-500g-paket.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": true,
+      "sss": [
+        [
+          "5'li setin içinde neler var?",
+          "Fındık ezmesi 350 g, kakaolu fındık kreması 320 g, kavrulmuş iç fındık 500 g, naturel fındık 500 g ve fındık krokanı 400 g; her birinden 1 adet."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Satın Al” düğmesiyle Shopier’deki ürün sayfasına gidip kart ile güvenli ödeme yapabilirsiniz. Siparişiniz anlaşmalı kargo firmalarıyla güvenli bir şekilde gönderilir."
         ]
       ]
     }
