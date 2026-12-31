@@ -429,6 +429,564 @@
           "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
         ]
       ]
+    },
+    {
+      "kod": "set-naturel-kavrulmus",
+      "ad": "ÇATONUT 2'li Set: Naturel Fındık + Kavrulmuş Fındık",
+      "baslik": "ÇATONUT 2'li Set: Naturel Fındık + Kavrulmuş Fındık",
+      "kategori": "findik-setleri",
+      "fiyat": 870,
+      "eski_fiyat": null,
+      "kisa": "1 adet naturel iç fındık 500 g, 1 adet kavrulmuş iç fındık 500 g.",
+      "aciklama": "Set içeriği:\n– Naturel iç fındık, 500 g (1 adet)\n– Kavrulmuş iç fındık, 500 g (1 adet)\n\nİçindekiler\nNaturel iç fındık: %100 fındık.\nKavrulmuş iç fındık: %100 fındık.\n\nAlerjen: Fındık içerir. Eser miktarda diğer sert kabuklu meyveleri içerebilir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/naturel-kavrulmus.jpg",
+      "ek_gorseller": [
+        "img/urunler/naturel-findik-500g.jpg",
+        "img/urunler/kavrulmus-ic-findik-500g-paket.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "1 adet naturel iç fındık 500 g, 1 adet kavrulmuş iç fındık 500 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-naturel-ezme",
+      "ad": "ÇATONUT 2'li Set: Fındık Ezmesi + Naturel Fındık",
+      "baslik": "ÇATONUT 2'li Set: Fındık Ezmesi + Naturel Fındık",
+      "kategori": "findik-setleri",
+      "fiyat": 760,
+      "eski_fiyat": null,
+      "kisa": "1 adet %85 fındıklı fındık ezmesi 350 g, 1 adet naturel iç fındık 500 g.",
+      "aciklama": "Set içeriği:\n– %85 fındıklı fındık ezmesi, 350 g cam kavanoz (1 adet)\n– Naturel iç fındık, 500 g (1 adet)\n\nİçindekiler\nFındık ezmesi: fındık (%85), pancar şekeri.\nNaturel iç fındık: %100 fındık.\n\nAlerjen: Fındık içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/naturel-ezme.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-ezmesi-350g.jpg",
+        "img/urunler/naturel-findik-500g.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "1 adet %85 fındıklı fındık ezmesi 350 g, 1 adet naturel iç fındık 500 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-naturel-krema",
+      "ad": "ÇATONUT 2'li Set: Kakaolu Krema + Naturel Fındık",
+      "baslik": "ÇATONUT 2'li Set: Kakaolu Krema + Naturel Fındık",
+      "kategori": "findik-setleri",
+      "fiyat": 760,
+      "eski_fiyat": null,
+      "kisa": "1 adet %40 fındıklı kakaolu fındık kreması 320 g, 1 adet naturel iç fındık 500 g.",
+      "aciklama": "Set içeriği:\n– %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (1 adet)\n– Naturel iç fındık, 500 g (1 adet)\n\nİçindekiler\nKakaolu krema: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini.\nNaturel iç fındık: %100 fındık.\n\nAlerjen: Fındık ve süt içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/naturel-krema.jpg",
+      "ek_gorseller": [
+        "img/urunler/kakaolu-findik-kremasi-320.jpg",
+        "img/urunler/naturel-findik-500g.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "1 adet %40 fındıklı kakaolu fındık kreması 320 g, 1 adet naturel iç fındık 500 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-krokan-ezme",
+      "ad": "ÇATONUT 2'li Set: Fındık Krokanı + Fındık Ezmesi",
+      "baslik": "ÇATONUT 2'li Set: Fındık Krokanı + Fındık Ezmesi",
+      "kategori": "findik-setleri",
+      "fiyat": 1000,
+      "eski_fiyat": null,
+      "kisa": "1 adet fındık krokanı 400 g, 1 adet %85 fındıklı fındık ezmesi 350 g.",
+      "aciklama": "Set içeriği:\n– Fındık krokanı, 400 g (1 adet)\n– %85 fındıklı fındık ezmesi, 350 g cam kavanoz (1 adet)\n\nİçindekiler\nKrokan: fındık, pancar şekeri.\nFındık ezmesi: fındık (%85), pancar şekeri.\n\nAlerjen: Fındık içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/krokan-ezme.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-krokani-400g.jpg",
+        "img/urunler/findik-ezmesi-350g.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "1 adet fındık krokanı 400 g, 1 adet %85 fındıklı fındık ezmesi 350 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-krokan-krema",
+      "ad": "ÇATONUT 2'li Set: Fındık Krokanı + Kakaolu Krema",
+      "baslik": "ÇATONUT 2'li Set: Fındık Krokanı + Kakaolu Krema",
+      "kategori": "findik-setleri",
+      "fiyat": 1000,
+      "eski_fiyat": null,
+      "kisa": "1 adet fındık krokanı 400 g, 1 adet %40 fındıklı kakaolu fındık kreması 320 g.",
+      "aciklama": "Set içeriği:\n– Fındık krokanı, 400 g (1 adet)\n– %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (1 adet)\n\nİçindekiler\nKrokan: fındık, pancar şekeri.\nKakaolu krema: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini.\n\nAlerjen: Fındık ve süt içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/krokan-krema.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-krokani-400g.jpg",
+        "img/urunler/kakaolu-findik-kremasi-320.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "1 adet fındık krokanı 400 g, 1 adet %40 fındıklı kakaolu fındık kreması 320 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-krokan-kavrulmus",
+      "ad": "ÇATONUT 2'li Set: Fındık Krokanı + Kavrulmuş Fındık",
+      "baslik": "ÇATONUT 2'li Set: Fındık Krokanı + Kavrulmuş Fındık",
+      "kategori": "findik-setleri",
+      "fiyat": 1120,
+      "eski_fiyat": null,
+      "kisa": "1 adet fındık krokanı 400 g, 1 adet kavrulmuş iç fındık 500 g.",
+      "aciklama": "Set içeriği:\n– Fındık krokanı, 400 g (1 adet)\n– Kavrulmuş iç fındık, 500 g (1 adet)\n\nİçindekiler\nKrokan: fındık, pancar şekeri.\nKavrulmuş iç fındık: %100 fındık.\n\nAlerjen: Fındık içerir. Eser miktarda diğer sert kabuklu meyveleri içerebilir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/krokan-kavrulmus.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-krokani-400g.jpg",
+        "img/urunler/kavrulmus-ic-findik-500g-paket.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "1 adet fındık krokanı 400 g, 1 adet kavrulmuş iç fındık 500 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-krokan-naturel",
+      "ad": "ÇATONUT 2'li Set: Fındık Krokanı + Naturel Fındık",
+      "baslik": "ÇATONUT 2'li Set: Fındık Krokanı + Naturel Fındık",
+      "kategori": "findik-setleri",
+      "fiyat": 1120,
+      "eski_fiyat": null,
+      "kisa": "1 adet fındık krokanı 400 g, 1 adet naturel iç fındık 500 g.",
+      "aciklama": "Set içeriği:\n– Fındık krokanı, 400 g (1 adet)\n– Naturel iç fındık, 500 g (1 adet)\n\nİçindekiler\nKrokan: fındık, pancar şekeri.\nNaturel iç fındık: %100 fındık.\n\nAlerjen: Fındık içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/krokan-naturel.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-krokani-400g.jpg",
+        "img/urunler/naturel-findik-500g.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "1 adet fındık krokanı 400 g, 1 adet naturel iç fındık 500 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-krokan-ezme-krema",
+      "ad": "ÇATONUT 3'lü Set: Fındık Krokanı + Fındık Ezmesi + Kakaolu Krema",
+      "baslik": "ÇATONUT 3'lü Set: Fındık Krokanı + Fındık Ezmesi + Kakaolu Krema",
+      "kategori": "findik-setleri",
+      "fiyat": 1320,
+      "eski_fiyat": null,
+      "kisa": "1 adet fındık krokanı 400 g, 1 adet %85 fındıklı fındık ezmesi 350 g, 1 adet %40 fındıklı kakaolu fındık kreması 320 g.",
+      "aciklama": "Set içeriği:\n– Fındık krokanı, 400 g (1 adet)\n– %85 fındıklı fındık ezmesi, 350 g cam kavanoz (1 adet)\n– %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (1 adet)\n\nİçindekiler\nKrokan: fındık, pancar şekeri.\nFındık ezmesi: fındık (%85), pancar şekeri.\nKakaolu krema: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini.\n\nAlerjen: Fındık ve süt içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/krokan-ezme-krema.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-krokani-400g.jpg",
+        "img/urunler/findik-ezmesi-350g.jpg",
+        "img/urunler/kakaolu-findik-kremasi-320.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "1 adet fındık krokanı 400 g, 1 adet %85 fındıklı fındık ezmesi 350 g, 1 adet %40 fındıklı kakaolu fındık kreması 320 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-2-ezme-krema",
+      "ad": "ÇATONUT 3'lü Set: 2 Fındık Ezmesi + 1 Kakaolu Krema",
+      "baslik": "ÇATONUT 3'lü Set: 2 Fındık Ezmesi + 1 Kakaolu Krema",
+      "kategori": "findik-setleri",
+      "fiyat": 840,
+      "eski_fiyat": null,
+      "kisa": "2 adet %85 fındıklı fındık ezmesi 350 g, 1 adet %40 fındıklı kakaolu fındık kreması 320 g.",
+      "aciklama": "Set içeriği:\n– %85 fındıklı fındık ezmesi, 350 g cam kavanoz (2 adet)\n– %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (1 adet)\n\nİçindekiler\nFındık ezmesi: fındık (%85), pancar şekeri.\nKakaolu krema: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini.\n\nAlerjen: Fındık ve süt içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/2-ezme-krema.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-ezmesi-350g.jpg",
+        "img/urunler/kakaolu-findik-kremasi-320.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "2 adet %85 fındıklı fındık ezmesi 350 g, 1 adet %40 fındıklı kakaolu fındık kreması 320 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-ezme-2-krema",
+      "ad": "ÇATONUT 3'lü Set: 1 Fındık Ezmesi + 2 Kakaolu Krema",
+      "baslik": "ÇATONUT 3'lü Set: 1 Fındık Ezmesi + 2 Kakaolu Krema",
+      "kategori": "findik-setleri",
+      "fiyat": 840,
+      "eski_fiyat": null,
+      "kisa": "1 adet %85 fındıklı fındık ezmesi 350 g, 2 adet %40 fındıklı kakaolu fındık kreması 320 g.",
+      "aciklama": "Set içeriği:\n– %85 fındıklı fındık ezmesi, 350 g cam kavanoz (1 adet)\n– %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (2 adet)\n\nİçindekiler\nFındık ezmesi: fındık (%85), pancar şekeri.\nKakaolu krema: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini.\n\nAlerjen: Fındık ve süt içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/ezme-2-krema.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-ezmesi-350g.jpg",
+        "img/urunler/kakaolu-findik-kremasi-320.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "1 adet %85 fındıklı fındık ezmesi 350 g, 2 adet %40 fındıklı kakaolu fındık kreması 320 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-3-ezme",
+      "ad": "ÇATONUT 3'lü Fındık Ezmesi 3 x 350 g",
+      "baslik": "ÇATONUT 3'lü Fındık Ezmesi 3 x 350 g",
+      "kategori": "findik-setleri",
+      "fiyat": 840,
+      "eski_fiyat": null,
+      "kisa": "3 adet %85 fındıklı fındık ezmesi 350 g.",
+      "aciklama": "Set içeriği:\n– %85 fındıklı fındık ezmesi, 350 g cam kavanoz (3 adet)\n\nİçindekiler\nFındık ezmesi: fındık (%85), pancar şekeri.\n\nAlerjen: Fındık içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/3-ezme.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-ezmesi-350g.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "3 adet %85 fındıklı fındık ezmesi 350 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-4-ezme",
+      "ad": "ÇATONUT 4'lü Fındık Ezmesi 4 x 350 g",
+      "baslik": "ÇATONUT 4'lü Fındık Ezmesi 4 x 350 g",
+      "kategori": "findik-setleri",
+      "fiyat": 1100,
+      "eski_fiyat": null,
+      "kisa": "4 adet %85 fındıklı fındık ezmesi 350 g.",
+      "aciklama": "Set içeriği:\n– %85 fındıklı fındık ezmesi, 350 g cam kavanoz (4 adet)\n\nİçindekiler\nFındık ezmesi: fındık (%85), pancar şekeri.\n\nAlerjen: Fındık içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/4-ezme.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-ezmesi-350g.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "4 adet %85 fındıklı fındık ezmesi 350 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-4-krema",
+      "ad": "ÇATONUT 4'lü Kakaolu Krema 4 x 320 g",
+      "baslik": "ÇATONUT 4'lü Kakaolu Krema 4 x 320 g",
+      "kategori": "findik-setleri",
+      "fiyat": 1100,
+      "eski_fiyat": null,
+      "kisa": "4 adet %40 fındıklı kakaolu fındık kreması 320 g.",
+      "aciklama": "Set içeriği:\n– %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (4 adet)\n\nİçindekiler\nKakaolu krema: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini.\n\nAlerjen: Fındık ve süt içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/4-krema.jpg",
+      "ek_gorseller": [
+        "img/urunler/kakaolu-findik-kremasi-320.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "4 adet %40 fındıklı kakaolu fındık kreması 320 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-2-ezme-2-krema",
+      "ad": "ÇATONUT 4'lü Set: 2 Fındık Ezmesi + 2 Kakaolu Krema",
+      "baslik": "ÇATONUT 4'lü Set: 2 Fındık Ezmesi + 2 Kakaolu Krema",
+      "kategori": "findik-setleri",
+      "fiyat": 1100,
+      "eski_fiyat": null,
+      "kisa": "2 adet %85 fındıklı fındık ezmesi 350 g, 2 adet %40 fındıklı kakaolu fındık kreması 320 g.",
+      "aciklama": "Set içeriği:\n– %85 fındıklı fındık ezmesi, 350 g cam kavanoz (2 adet)\n– %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (2 adet)\n\nİçindekiler\nFındık ezmesi: fındık (%85), pancar şekeri.\nKakaolu krema: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini.\n\nAlerjen: Fındık ve süt içerir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/2-ezme-2-krema.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-ezmesi-350g.jpg",
+        "img/urunler/kakaolu-findik-kremasi-320.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "2 adet %85 fındıklı fındık ezmesi 350 g, 2 adet %40 fındıklı kakaolu fındık kreması 320 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-3-findik",
+      "ad": "ÇATONUT 3'lü Kavrulmuş Fındık 3 x 500 g",
+      "baslik": "ÇATONUT 3'lü Kavrulmuş Fındık 3 x 500 g",
+      "kategori": "findik-setleri",
+      "fiyat": 1300,
+      "eski_fiyat": null,
+      "kisa": "3 adet kavrulmuş iç fındık 500 g.",
+      "aciklama": "Set içeriği:\n– Kavrulmuş iç fındık, 500 g (3 adet)\n\nİçindekiler\nKavrulmuş iç fındık: %100 fındık.\n\nAlerjen: Fındık içerir. Eser miktarda diğer sert kabuklu meyveleri içerebilir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/3-findik.jpg",
+      "ek_gorseller": [
+        "img/urunler/kavrulmus-ic-findik-500g-paket.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "3 adet kavrulmuş iç fındık 500 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-2-findik-ezme",
+      "ad": "ÇATONUT 3'lü Set: 2 Kavrulmuş Fındık + 1 Fındık Ezmesi",
+      "baslik": "ÇATONUT 3'lü Set: 2 Kavrulmuş Fındık + 1 Fındık Ezmesi",
+      "kategori": "findik-setleri",
+      "fiyat": 1150,
+      "eski_fiyat": null,
+      "kisa": "2 adet kavrulmuş iç fındık 500 g, 1 adet %85 fındıklı fındık ezmesi 350 g.",
+      "aciklama": "Set içeriği:\n– Kavrulmuş iç fındık, 500 g (2 adet)\n– %85 fındıklı fındık ezmesi, 350 g cam kavanoz (1 adet)\n\nİçindekiler\nKavrulmuş iç fındık: %100 fındık.\nFındık ezmesi: fındık (%85), pancar şekeri.\n\nAlerjen: Fındık içerir. Eser miktarda diğer sert kabuklu meyveleri içerebilir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/2-findik-ezme.jpg",
+      "ek_gorseller": [
+        "img/urunler/kavrulmus-ic-findik-500g-paket.jpg",
+        "img/urunler/findik-ezmesi-350g.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "2 adet kavrulmuş iç fındık 500 g, 1 adet %85 fındıklı fındık ezmesi 350 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-2-findik-krema",
+      "ad": "ÇATONUT 3'lü Set: 2 Kavrulmuş Fındık + 1 Kakaolu Krema",
+      "baslik": "ÇATONUT 3'lü Set: 2 Kavrulmuş Fındık + 1 Kakaolu Krema",
+      "kategori": "findik-setleri",
+      "fiyat": 1150,
+      "eski_fiyat": null,
+      "kisa": "2 adet kavrulmuş iç fındık 500 g, 1 adet %40 fındıklı kakaolu fındık kreması 320 g.",
+      "aciklama": "Set içeriği:\n– Kavrulmuş iç fındık, 500 g (2 adet)\n– %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (1 adet)\n\nİçindekiler\nKavrulmuş iç fındık: %100 fındık.\nKakaolu krema: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini.\n\nAlerjen: Fındık ve süt içerir. Eser miktarda diğer sert kabuklu meyveleri içerebilir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/2-findik-krema.jpg",
+      "ek_gorseller": [
+        "img/urunler/kavrulmus-ic-findik-500g-paket.jpg",
+        "img/urunler/kakaolu-findik-kremasi-320.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "2 adet kavrulmuş iç fındık 500 g, 1 adet %40 fındıklı kakaolu fındık kreması 320 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-2-ezme-findik",
+      "ad": "ÇATONUT 3'lü Set: 2 Fındık Ezmesi + 1 Kavrulmuş Fındık",
+      "baslik": "ÇATONUT 3'lü Set: 2 Fındık Ezmesi + 1 Kavrulmuş Fındık",
+      "kategori": "findik-setleri",
+      "fiyat": 990,
+      "eski_fiyat": null,
+      "kisa": "2 adet %85 fındıklı fındık ezmesi 350 g, 1 adet kavrulmuş iç fındık 500 g.",
+      "aciklama": "Set içeriği:\n– %85 fındıklı fındık ezmesi, 350 g cam kavanoz (2 adet)\n– Kavrulmuş iç fındık, 500 g (1 adet)\n\nİçindekiler\nFındık ezmesi: fındık (%85), pancar şekeri.\nKavrulmuş iç fındık: %100 fındık.\n\nAlerjen: Fındık içerir. Eser miktarda diğer sert kabuklu meyveleri içerebilir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/2-ezme-findik.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-ezmesi-350g.jpg",
+        "img/urunler/kavrulmus-ic-findik-500g-paket.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "2 adet %85 fındıklı fındık ezmesi 350 g, 1 adet kavrulmuş iç fındık 500 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-2-krema-findik",
+      "ad": "ÇATONUT 3'lü Set: 2 Kakaolu Krema + 1 Kavrulmuş Fındık",
+      "baslik": "ÇATONUT 3'lü Set: 2 Kakaolu Krema + 1 Kavrulmuş Fındık",
+      "kategori": "findik-setleri",
+      "fiyat": 990,
+      "eski_fiyat": null,
+      "kisa": "2 adet %40 fındıklı kakaolu fındık kreması 320 g, 1 adet kavrulmuş iç fındık 500 g.",
+      "aciklama": "Set içeriği:\n– %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (2 adet)\n– Kavrulmuş iç fındık, 500 g (1 adet)\n\nİçindekiler\nKakaolu krema: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini.\nKavrulmuş iç fındık: %100 fındık.\n\nAlerjen: Fındık ve süt içerir. Eser miktarda diğer sert kabuklu meyveleri içerebilir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/2-krema-findik.jpg",
+      "ek_gorseller": [
+        "img/urunler/kakaolu-findik-kremasi-320.jpg",
+        "img/urunler/kavrulmus-ic-findik-500g-paket.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "2 adet %40 fındıklı kakaolu fındık kreması 320 g, 1 adet kavrulmuş iç fındık 500 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
+    },
+    {
+      "kod": "set-2-ezme-2-krema-findik",
+      "ad": "ÇATONUT 5'li Set: 2 Fındık Ezmesi + 2 Kakaolu Krema + 1 Kavrulmuş Fındık",
+      "baslik": "ÇATONUT 5'li Set: 2 Fındık Ezmesi + 2 Kakaolu Krema + 1 Kavrulmuş Fındık",
+      "kategori": "findik-setleri",
+      "fiyat": 1530,
+      "eski_fiyat": null,
+      "kisa": "2 adet %85 fındıklı fındık ezmesi 350 g, 2 adet %40 fındıklı kakaolu fındık kreması 320 g, 1 adet kavrulmuş iç fındık 500 g.",
+      "aciklama": "Set içeriği:\n– %85 fındıklı fındık ezmesi, 350 g cam kavanoz (2 adet)\n– %40 fındıklı kakaolu fındık kreması, 320 g cam kavanoz (2 adet)\n– Kavrulmuş iç fındık, 500 g (1 adet)\n\nİçindekiler\nFındık ezmesi: fındık (%85), pancar şekeri.\nKakaolu krema: fındık (%40), pancar şekeri, ayçiçek yağı, süt tozu, peynir altı suyu tozu, kakao, pamuk yağı, ayçiçek lesitini.\nKavrulmuş iç fındık: %100 fındık.\n\nAlerjen: Fındık ve süt içerir. Eser miktarda diğer sert kabuklu meyveleri içerebilir.\n\nSaklama: Serin ve kuru yerde, ışıktan uzakta saklayınız.",
+      "gorsel": "img/urunler/paket/2-ezme-2-krema-findik.jpg",
+      "ek_gorseller": [
+        "img/urunler/findik-ezmesi-350g.jpg",
+        "img/urunler/kakaolu-findik-kremasi-320.jpg",
+        "img/urunler/kavrulmus-ic-findik-500g-paket.jpg"
+      ],
+      "shopier_link": "",
+      "stokta": true,
+      "one_cikan": false,
+      "sss": [
+        [
+          "Sette neler var?",
+          "2 adet %85 fındıklı fındık ezmesi 350 g, 2 adet %40 fındıklı kakaolu fındık kreması 320 g, 1 adet kavrulmuş iç fındık 500 g."
+        ],
+        [
+          "Nasıl sipariş verebilirim?",
+          "“Instagram'dan Sipariş Ver” düğmesine dokunup bize hangi seti istediğinizi yazın. Ödeme ve teslimat bilgisini mesajda paylaşırız."
+        ]
+      ]
     }
   ],
   "yorumlar": [
