@@ -55,7 +55,7 @@
 
   const buyBtn = (p, cls = '') => !p.stokta ? `<button class="btn ghost ${cls}" disabled>Tükendi</button>`
     : p.shopier_link ? `<a class="btn ${cls}" href="${esc(p.shopier_link)}" rel="noopener">Satın Al</a>`
-    : `<button class="btn ghost ${cls}" disabled>Yakında satışta</button>`;
+    : `<a class="btn ${cls}" href="https://ig.me/m/catonut_tr" target="_blank" rel="noopener">Instagram'dan Sipariş Ver</a>`;
   const card = p => `<article class="card"><a href="urun/${esc(p.kod)}.html" class="card-img">${p.eski_fiyat ? `<span class="tag">%${Math.round((1 - p.fiyat / p.eski_fiyat) * 100)} İndirim</span>` : ''}<img src="${esc(p.gorsel || 'img/placeholder.svg')}" alt="${esc(p.ad)}" loading="lazy"></a>
 <div class="card-body"><a href="urun/${esc(p.kod)}.html" class="card-name">${esc(p.ad)}</a><div class="price">${p.eski_fiyat ? `<s>${tl(p.eski_fiyat)}</s>` : ''}<b>${tl(p.fiyat)}</b></div>${buyBtn(p)}</div></article>`;
   const grid = ps => ps.length ? `<div class="grid">${ps.map(card).join('')}</div>` : '<p class="empty">Bu bölümde henüz ürün yok.</p>';
