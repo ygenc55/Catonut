@@ -86,7 +86,7 @@ const pages = {
     desc: 'Çatonut kurumsal hediye kutuları, toptan fındık, fındık ezmesi ve kakaolu fındık kreması. Firmanıza özel adet ve teslimat planı için teklif isteyin.',
     keywords: 'kurumsal hediye, toptan fındık, kurumsal yılbaşı hediyesi, toptan fındık ezmesi, bayilik' },
   'hakkimizda.html': { path: '/hakkimizda.html', title: 'Hakkımızda | Çatonut',
-    desc: 'Terme’de kurulmuş aile markası Çatonut: kendi bahçemizden kavrulmuş iç fındık, fındık ezmesi ve kakaolu fındık kreması. Misyonumuz, vizyonumuz ve değerlerimiz.' },
+    desc: 'Terme’de kurulmuş aile markası Çatonut: kendi bahçemizden ve bölgemizin üreticilerinden kavrulmuş iç fındık, fındık ezmesi ve kakaolu fındık kreması. Misyonumuz, vizyonumuz ve değerlerimiz.' },
   'findik-ezmesi-rehberi.html': { path: '/findik-ezmesi-rehberi.html', title: 'Fındık Ezmesi Nedir, Nasıl Tüketilir? | Çatonut Rehber', type: 'article',
     desc: 'Fındık ezmesi nedir, kakaolu fındık kremasından farkı ne, fındık oranına neden bakılmalı? Tüketim ve saklama önerileriyle kısa rehber.',
     image: (all.find(p => p.kategori === 'findik-ezmesi') || {}).gorsel,

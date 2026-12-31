@@ -13,7 +13,7 @@
     {
       "ad": "Fındık",
       "kod": "findik",
-      "aciklama": "Çatonut fındıkları kendi bahçemizden gelen yağlı Karadeniz fındığıdır. En tazesini göndermek için fındıklarımızı siparişe göre kavurup paketliyoruz. Atıştırmalık olarak, kahvaltıda ya da tatlı ve hamur işlerinde kullanabilirsiniz."
+      "aciklama": "Çatonut fındıkları kendi bahçemizden ve bölgemizin üreticilerinden gelen yağlı Karadeniz fındığıdır. En tazesini göndermek için fındıklarımızı siparişe göre kavurup paketliyoruz. Atıştırmalık olarak, kahvaltıda ya da tatlı ve hamur işlerinde kullanabilirsiniz."
     },
     {
       "ad": "Kakaolu Fındık Kreması",
@@ -45,7 +45,7 @@
       "fiyat": 500,
       "eski_fiyat": null,
       "kisa": "Yağlı fındık, taze kavrulmuş ve kabuğu soyulmuş.",
-      "aciklama": "Çatonut Kavrulmuş İç Fındık, kendi bahçemizden gelen yağlı Karadeniz fındığıdır. En tazesini göndermek için fındıklarımızı siparişe göre kavurup 500 g’lık paketlerde gönderiyoruz.\n\nNasıl tüketilir?\n– Atıştırmalık olarak tek başına.\n– Kahvaltıda, yoğurt ve yulafla.\n– Baklava, kek, kurabiye ve tatlılarda.\n\nSaklama: Serin ve kuru yerde, ağzı kapalı olarak muhafaza ediniz.",
+      "aciklama": "Çatonut Kavrulmuş İç Fındık, kendi bahçemizden ve bölgemizin üreticilerinden gelen yağlı Karadeniz fındığıdır. En tazesini göndermek için fındıklarımızı siparişe göre kavurup 500 g’lık paketlerde gönderiyoruz.\n\nNasıl tüketilir?\n– Atıştırmalık olarak tek başına.\n– Kahvaltıda, yoğurt ve yulafla.\n– Baklava, kek, kurabiye ve tatlılarda.\n\nSaklama: Serin ve kuru yerde, ağzı kapalı olarak muhafaza ediniz.",
       "gorsel": "img/urunler/kavrulmus-ic-findik-500g-paket.jpg?v=2",
       "ek_gorseller": [
         "img/urunler/kavrulmus-ic-findik-500g-tas.jpg",
@@ -155,7 +155,7 @@
       "fiyat": 999,
       "eski_fiyat": 1098,
       "kisa": "Fındık ezmesi 350 g, kakaolu fındık kreması 320 g ve kavrulmuş iç fındık 500 g; altın kurdeleli hediyelik kutuda.",
-      "aciklama": "Çatonut Yılbaşı Paketi, en çok sevilen üç ürünümüzü tek kutuda buluşturur. Kutuda %85 fındıklı fındık ezmesi (350 g cam kavanoz), %40 fındıklı kakaolu fındık kreması (320 g cam kavanoz) ve siparişe göre kavrulmuş iç fındık (500 g) yer alır.\n\nFındıklarımız Terme'de, kendi bahçemizden gelen yağlı Karadeniz fındığıdır. Ürünler sipariş sonrası taze kavrulup hazırlanır ve altın kurdeleli, sade tasarımlı hediyelik kutuda gönderilir.\n\nKime hediye edilir?\n– Yılbaşı hediyesi arayanlara.\n– Aile, arkadaş ve iş çevresine fındık hediyesi göndermek isteyenlere.\n– Kahvaltılık ve atıştırmalığı bir arada tutmak isteyenlere.\n\nKutu içeriği sabittir; ürünleri tek tek de sipariş edebilirsiniz. Sipariş sonrası taze kavrulma nedeniyle teslimat 10 gün içinde tamamlanır.\n\nSaklama: Kavanozları açtıktan sonra serin yerde, ağzı kapalı saklayınız. Fındık ezmesinin üstünde zamanla toplanan yağ fındığın kendi yağıdır; kullanmadan önce karıştırmanız yeterlidir.",
+      "aciklama": "Çatonut Yılbaşı Paketi, en çok sevilen üç ürünümüzü tek kutuda buluşturur. Kutuda %85 fındıklı fındık ezmesi (350 g cam kavanoz), %40 fındıklı kakaolu fındık kreması (320 g cam kavanoz) ve siparişe göre kavrulmuş iç fındık (500 g) yer alır.\n\nFındıklarımız kendi bahçemizden ve bölgemizin üreticilerinden gelen yağlı Karadeniz fındığıdır. Ürünler sipariş sonrası taze kavrulup hazırlanır ve altın kurdeleli, sade tasarımlı hediyelik kutuda gönderilir.\n\nKime hediye edilir?\n– Yılbaşı hediyesi arayanlara.\n– Aile, arkadaş ve iş çevresine fındık hediyesi göndermek isteyenlere.\n– Kahvaltılık ve atıştırmalığı bir arada tutmak isteyenlere.\n\nKutu içeriği sabittir; ürünleri tek tek de sipariş edebilirsiniz. Sipariş sonrası taze kavrulma nedeniyle teslimat 10 gün içinde tamamlanır.\n\nSaklama: Kavanozları açtıktan sonra serin yerde, ağzı kapalı saklayınız. Fındık ezmesinin üstünde zamanla toplanan yağ fındığın kendi yağıdır; kullanmadan önce karıştırmanız yeterlidir.",
       "gorsel": "img/urunler/yilbasi-paketi.jpg",
       "shopier_link": "https://www.shopier.com/catonut/53847226",
       "stokta": true,
