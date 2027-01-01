@@ -1,26 +1,221 @@
 [
-{"kod":"findik-ezmeli-yulaf-lapasi","ad":"Fındık Ezmeli Yulaf Lapası","ozet":"10 dakikada hazır, tek tencerede pişen kahvaltı. Fındık ezmesi ocaktan alındıktan sonra karıştırılır.","sure":"10 dakika","kisi":"1 kişilik","pt":"PT10M",
- "malzeme":["50 g yulaf ezmesi","250 ml süt ya da su","1 yemek kaşığı fındık ezmesi","1 küçük muz","1 tutam tuz","Üzeri için birkaç kavrulmuş fındık"],
- "adim":["Yulafı, sütü ve tuzu küçük bir tencereye alın.","Orta ateşte karıştırarak 5 dakika kadar, kıvam alana dek pişirin.","Ocaktan alın, fındık ezmesini ekleyip karıştırın.","Muzu dilimleyip üzerine koyun, kavrulmuş fındığı kırarak serpin."],
- "ipucu":"Lapa soğudukça koyulaşır. Açmak için bir iki kaşık sıcak süt ekleyin.","alerjen":"Fındık, süt ve yulaf (gluten) içerir.","urun":"findik-ezmesi-350g"},
-{"kod":"findik-ezmeli-kurabiye","ad":"Fındık Ezmeli Kurabiye","ozet":"Tereyağı gerekmiyor, yağ fındık ezmesinden geliyor. Yaklaşık 16 kurabiye çıkar.","sure":"30 dakika","kisi":"16 adet","pt":"PT30M",
- "malzeme":["150 g fındık ezmesi","60 g toz şeker","1 yumurta","120 g un","Yarım çay kaşığı kabartma tozu","1 tutam tuz"],
- "adim":["Fırını 175 dereceye ayarlayın, tepsiye pişirme kâğıdı serin.","Fındık ezmesini kavanozda karıştırıp tartın. Şeker ve yumurtayla birlikte çırpın.","Un, kabartma tozu ve tuzu ekleyip yumuşak bir hamur yapın. Ele yapışıyorsa bir kaşık daha un ekleyin.","3 santim kadar parçalar koparıp yuvarlayın, çatalla hafifçe bastırın.","Kenarları hafif renk alana kadar 10-12 dakika pişirin. Tepside soğumaya bırakın."],
- "ipucu":"Fırından yumuşak çıkar, soğuyunca sertleşir. Fazla pişirmeyin.","alerjen":"Fındık, yumurta ve buğday (gluten) içerir.","urun":"findik-ezmesi-350g"},
-{"kod":"kakaolu-findik-kremali-krep","ad":"Kakaolu Fındık Kremalı Krep","ozet":"Dört malzemeli ince krep, içine kakaolu fındık kreması. Yaklaşık 8 krep çıkar.","sure":"30 dakika","kisi":"8 adet","pt":"PT30M",
- "malzeme":["2 yumurta","300 ml süt","125 g un","1 tutam tuz","Tavayı yağlamak için az tereyağı","Her krep için 1 yemek kaşığı kakaolu fındık kreması"],
- "adim":["Yumurta, süt ve tuzu çırpın. Unu azar azar ekleyip pürüzsüz, akışkan bir hamur yapın.","Hamuru 10 dakika dinlendirin.","Tavayı ısıtıp hafifçe yağlayın. Bir kepçe hamuru ince yayın.","Alt yüzü renk alınca çevirin, diğer yüzünü yarım dakika pişirin.","Krep ılıkken kremayı sürün, katlayın ya da sarın."],
- "ipucu":"İlk krep genellikle tutmaz, tavanın ısısını onunla ayarlayın.","alerjen":"Fındık, süt, yumurta ve buğday (gluten) içerir.","urun":"kakaolu-findik-kremasi"},
-{"kod":"findik-ezmeli-hurma-toplari","ad":"Fındık Ezmeli Hurma Topları","ozet":"Fırın gerekmiyor. Hurma, yulaf ve fındık ezmesi robotta çekilip yuvarlanır. Yaklaşık 14 top çıkar.","sure":"15 dakika","kisi":"14 adet","pt":"PT15M",
- "malzeme":["150 g çekirdeksiz yumuşak hurma","80 g yulaf ezmesi","60 g fındık ezmesi","1 yemek kaşığı kakao","50 g kavrulmuş fındık"],
- "adim":["Hurma sertse 10 dakika sıcak suda bekletip iyice süzün.","Fındığı robotta kırıp bir kenara alın.","Hurma, yulaf, fındık ezmesi ve kakaoyu robotta hamur gibi toplanana kadar çekin.","Lokmalık toplar yapın, kırık fındığa bulayın.","Buzdolabında yarım saat bekletin."],
- "ipucu":"Karışım dağılıyorsa bir tatlı kaşığı su, fazla yapışıyorsa bir kaşık yulaf ekleyin.","alerjen":"Fındık ve yulaf (gluten) içerir.","urun":"ezme-kavrulmus-findik-seti"},
-{"kod":"findikli-un-kurabiyesi","ad":"Fındıklı Un Kurabiyesi","ozet":"Ağızda dağılan klasik un kurabiyesi, içinde çekilmiş kavrulmuş fındık. Yaklaşık 20 adet çıkar.","sure":"35 dakika","kisi":"20 adet","pt":"PT35M",
- "malzeme":["125 g oda sıcaklığında tereyağı","60 g pudra şekeri","180 g un","80 g çekilmiş kavrulmuş fındık","1 tutam tuz"],
- "adim":["Fırını 170 dereceye ayarlayın.","Tereyağı ve pudra şekerini krema gibi olana kadar çırpın.","Un, çekilmiş fındık ve tuzu ekleyin. Hamur toplanınca yoğurmayı bırakın.","Küçük parçalar koparıp yuvarlayın, tepsiye dizin.","15-18 dakika pişirin. Üstü beyaz kalmalı, altı hafif renk almalı.","Tamamen soğuyunca üzerine pudra şekeri serpin."],
- "ipucu":"Sıcakken dokunmayın, kırılır.","alerjen":"Fındık, süt ve buğday (gluten) içerir.","urun":"kavrulmus-ic-findik-500g"},
-{"kod":"findik-ezmeli-muzlu-smoothie","ad":"Fındık Ezmeli Muzlu Smoothie","ozet":"Blenderda 5 dakikada hazırlanır. Muz tatlandırır, ayrıca şeker eklemeye gerek kalmaz.","sure":"5 dakika","kisi":"1 kişilik","pt":"PT5M",
- "malzeme":["1 olgun muz, dondurulmuşsa daha iyi","250 ml soğuk süt","1 yemek kaşığı fındık ezmesi","1 tutam tarçın"],
- "adim":["Muzu parçalara bölün.","Bütün malzemeleri blendera koyun.","Pürüzsüz olana kadar bir dakika çekin, bekletmeden için."],
- "ipucu":"Kakaolu olsun isterseniz fındık ezmesi yerine kakaolu fındık kreması kullanın.","alerjen":"Fındık ve süt içerir.","urun":"findik-ezmesi-350g"}
+ {
+  "kod": "findik-ezmeli-yulaf-lapasi",
+  "ad": "Fındık Ezmeli Yulaf Lapası",
+  "ozet": "10 dakikada hazır, tek tencerede pişen kahvaltı. Fındık ezmesi ocaktan alındıktan sonra karıştırılır.",
+  "sure": "10 dakika",
+  "kisi": "1 kişilik",
+  "pt": "PT10M",
+  "malzeme": [
+   "50 g yulaf ezmesi",
+   "250 ml süt ya da su",
+   "1 yemek kaşığı fındık ezmesi",
+   "1 küçük muz",
+   "1 tutam tuz",
+   "Üzeri için birkaç kavrulmuş fındık"
+  ],
+  "adim": [
+   "Yulafı, sütü ve tuzu küçük bir tencereye alın.",
+   "Orta ateşte karıştırarak 5 dakika kadar, kıvam alana dek pişirin.",
+   "Ocaktan alın, fındık ezmesini ekleyip karıştırın.",
+   "Muzu dilimleyip üzerine koyun, kavrulmuş fındığı kırarak serpin."
+  ],
+  "ipucu": "Lapa soğudukça koyulaşır. Açmak için bir iki kaşık sıcak süt ekleyin.",
+  "alerjen": "Fındık, süt ve yulaf (gluten) içerir.",
+  "urun": "findik-ezmesi-350g"
+ },
+ {
+  "kod": "findik-ezmeli-kurabiye",
+  "ad": "Fındık Ezmeli Kurabiye",
+  "ozet": "Tereyağı gerekmiyor, yağ fındık ezmesinden geliyor. Yaklaşık 16 kurabiye çıkar.",
+  "sure": "30 dakika",
+  "kisi": "16 adet",
+  "pt": "PT30M",
+  "malzeme": [
+   "150 g fındık ezmesi",
+   "60 g toz şeker",
+   "1 yumurta",
+   "120 g un",
+   "Yarım çay kaşığı kabartma tozu",
+   "1 tutam tuz"
+  ],
+  "adim": [
+   "Fırını 175 dereceye ayarlayın, tepsiye pişirme kâğıdı serin.",
+   "Fındık ezmesini kavanozda karıştırıp tartın. Şeker ve yumurtayla birlikte çırpın.",
+   "Un, kabartma tozu ve tuzu ekleyip yumuşak bir hamur yapın. Ele yapışıyorsa bir kaşık daha un ekleyin.",
+   "3 santim kadar parçalar koparıp yuvarlayın, çatalla hafifçe bastırın.",
+   "Kenarları hafif renk alana kadar 10-12 dakika pişirin. Tepside soğumaya bırakın."
+  ],
+  "ipucu": "Fırından yumuşak çıkar, soğuyunca sertleşir. Fazla pişirmeyin.",
+  "alerjen": "Fındık, yumurta ve buğday (gluten) içerir.",
+  "urun": "findik-ezmesi-350g"
+ },
+ {
+  "kod": "kakaolu-findik-kremali-krep",
+  "ad": "Kakaolu Fındık Kremalı Krep",
+  "ozet": "Dört malzemeli ince krep, içine kakaolu fındık kreması. Yaklaşık 8 krep çıkar.",
+  "sure": "30 dakika",
+  "kisi": "8 adet",
+  "pt": "PT30M",
+  "malzeme": [
+   "2 yumurta",
+   "300 ml süt",
+   "125 g un",
+   "1 tutam tuz",
+   "Tavayı yağlamak için az tereyağı",
+   "Her krep için 1 yemek kaşığı kakaolu fındık kreması"
+  ],
+  "adim": [
+   "Yumurta, süt ve tuzu çırpın. Unu azar azar ekleyip pürüzsüz, akışkan bir hamur yapın.",
+   "Hamuru 10 dakika dinlendirin.",
+   "Tavayı ısıtıp hafifçe yağlayın. Bir kepçe hamuru ince yayın.",
+   "Alt yüzü renk alınca çevirin, diğer yüzünü yarım dakika pişirin.",
+   "Krep ılıkken kremayı sürün, katlayın ya da sarın."
+  ],
+  "ipucu": "İlk krep genellikle tutmaz, tavanın ısısını onunla ayarlayın.",
+  "alerjen": "Fındık, süt, yumurta ve buğday (gluten) içerir.",
+  "urun": "kakaolu-findik-kremasi"
+ },
+ {
+  "kod": "findik-ezmeli-hurma-toplari",
+  "ad": "Fındık Ezmeli Hurma Topları",
+  "ozet": "Fırın gerekmiyor. Hurma, yulaf ve fındık ezmesi robotta çekilip yuvarlanır. Yaklaşık 14 top çıkar.",
+  "sure": "15 dakika",
+  "kisi": "14 adet",
+  "pt": "PT15M",
+  "malzeme": [
+   "150 g çekirdeksiz yumuşak hurma",
+   "80 g yulaf ezmesi",
+   "60 g fındık ezmesi",
+   "1 yemek kaşığı kakao",
+   "50 g kavrulmuş fındık"
+  ],
+  "adim": [
+   "Hurma sertse 10 dakika sıcak suda bekletip iyice süzün.",
+   "Fındığı robotta kırıp bir kenara alın.",
+   "Hurma, yulaf, fındık ezmesi ve kakaoyu robotta hamur gibi toplanana kadar çekin.",
+   "Lokmalık toplar yapın, kırık fındığa bulayın.",
+   "Buzdolabında yarım saat bekletin."
+  ],
+  "ipucu": "Karışım dağılıyorsa bir tatlı kaşığı su, fazla yapışıyorsa bir kaşık yulaf ekleyin.",
+  "alerjen": "Fındık ve yulaf (gluten) içerir.",
+  "urun": "ezme-kavrulmus-findik-seti"
+ },
+ {
+  "kod": "findikli-un-kurabiyesi",
+  "ad": "Fındıklı Un Kurabiyesi",
+  "ozet": "Ağızda dağılan klasik un kurabiyesi, içinde çekilmiş kavrulmuş fındık. Yaklaşık 20 adet çıkar.",
+  "sure": "35 dakika",
+  "kisi": "20 adet",
+  "pt": "PT35M",
+  "malzeme": [
+   "125 g oda sıcaklığında tereyağı",
+   "60 g pudra şekeri",
+   "180 g un",
+   "80 g çekilmiş kavrulmuş fındık",
+   "1 tutam tuz"
+  ],
+  "adim": [
+   "Fırını 170 dereceye ayarlayın.",
+   "Tereyağı ve pudra şekerini krema gibi olana kadar çırpın.",
+   "Un, çekilmiş fındık ve tuzu ekleyin. Hamur toplanınca yoğurmayı bırakın.",
+   "Küçük parçalar koparıp yuvarlayın, tepsiye dizin.",
+   "15-18 dakika pişirin. Üstü beyaz kalmalı, altı hafif renk almalı.",
+   "Tamamen soğuyunca üzerine pudra şekeri serpin."
+  ],
+  "ipucu": "Sıcakken dokunmayın, kırılır.",
+  "alerjen": "Fındık, süt ve buğday (gluten) içerir.",
+  "urun": "kavrulmus-ic-findik-500g"
+ },
+ {
+  "kod": "findik-ezmeli-muzlu-smoothie",
+  "ad": "Fındık Ezmeli Muzlu Smoothie",
+  "ozet": "Blenderda 5 dakikada hazırlanır. Muz tatlandırır, ayrıca şeker eklemeye gerek kalmaz.",
+  "sure": "5 dakika",
+  "kisi": "1 kişilik",
+  "pt": "PT5M",
+  "malzeme": [
+   "1 olgun muz, dondurulmuşsa daha iyi",
+   "250 ml soğuk süt",
+   "1 yemek kaşığı fındık ezmesi",
+   "1 tutam tarçın"
+  ],
+  "adim": [
+   "Muzu parçalara bölün.",
+   "Bütün malzemeleri blendera koyun.",
+   "Pürüzsüz olana kadar bir dakika çekin, bekletmeden için."
+  ],
+  "ipucu": "Kakaolu olsun isterseniz fındık ezmesi yerine kakaolu fındık kreması kullanın.",
+  "alerjen": "Fındık ve süt içerir.",
+  "urun": "findik-ezmesi-350g"
+ },
+ {
+  "kod": "evde-findik-ezmesi",
+  "ad": "Evde Fındık Ezmesi",
+  "ozet": "Fındık ezmesi evde nasıl yapılır? Kavrulmuş fındık, biraz pudra şekeri ve güçlü bir mutfak robotu yeterli. İşin sırrı sabırla çekmek.",
+  "sure": "20 dakika",
+  "kisi": "1 kavanoz",
+  "pt": "PT20M",
+  "malzeme": [
+   "300 g kavrulmuş iç fındık",
+   "2 yemek kaşığı pudra şekeri",
+   "1 tutam tuz"
+  ],
+  "adim": [
+   "Fındık çiğse 150 derece fırında, arada karıştırarak 12-15 dakika kavurun. Kavrulmuş aldıysanız 5 dakika ısıtmanız yeter.",
+   "Ilınan fındığı temiz bir bezle ovup kalan zarlarını ayırın.",
+   "Fındığı robota alın ve çekmeye başlayın. Önce un, sonra hamur gibi olur.",
+   "Her 1-2 dakikada bir durup kenarları sıyırın, makineyi dinlendirin. Fındık yağını bırakınca karışım akışkanlaşır. Bu, makineye göre 8-15 dakika sürer.",
+   "Pudra şekeri ve tuzu ekleyip 1 dakika daha çekin. Kuru, temiz bir kavanoza koyun."
+  ],
+  "ipucu": "Su eklemeyin, ezme topaklanır. Yağlı fındık daha çabuk akışkanlaşır.",
+  "alerjen": "Fındık içerir.",
+  "urun": "kavrulmus-ic-findik-500g"
+ },
+ {
+  "kod": "evde-kakaolu-findik-kremasi",
+  "ad": "Evde Kakaolu Fındık Kreması",
+  "ozet": "Kakaolu fındık kreması evde nasıl yapılır? Kavrulmuş fındık, kakao ve pudra şekeriyle, robotta hazırlanan ekmeğe sürmelik krema.",
+  "sure": "20 dakika",
+  "kisi": "1 kavanoz",
+  "pt": "PT20M",
+  "malzeme": [
+   "200 g kavrulmuş iç fındık",
+   "80 g pudra şekeri",
+   "25 g kakao",
+   "3 yemek kaşığı ayçiçek yağı",
+   "1 tutam tuz"
+  ],
+  "adim": [
+   "Kavrulmuş fındığı robotta, kenarları sıyırarak yağını bırakıp akışkanlaşana kadar çekin.",
+   "Pudra şekeri, kakao ve tuzu eleyerek ekleyin.",
+   "Yağı azar azar katıp pürüzsüz olana kadar 2-3 dakika daha çekin.",
+   "Koyu gelirse 1 kaşık daha yağ ekleyin. Kuru, temiz bir kavanoza alın."
+  ],
+  "ipucu": "Kremaya süt ya da su katmayın, hem topaklanır hem çabuk bozulur.",
+  "alerjen": "Fındık içerir.",
+  "urun": "kakaolu-findik-kremasi"
+ },
+ {
+  "kod": "evde-findik-krokani",
+  "ad": "Evde Fındık Krokanı",
+  "ozet": "Fındık krokanı nasıl yapılır? Karamelize şeker ve kavrulmuş fındıkla, iki malzemeyle hazırlanan çıtır krokan.",
+  "sure": "20 dakika",
+  "kisi": "6 kişilik",
+  "pt": "PT20M",
+  "malzeme": [
+   "150 g kavrulmuş iç fındık",
+   "150 g toz şeker",
+   "Tepsi için yağlı kağıt"
+  ],
+  "adim": [
+   "Tepsiye yağlı kağıt serin. Fındığı iri kırın ya da bütün bırakın.",
+   "Şekeri geniş bir tavada orta ateşte, karıştırmadan, tavayı çevirerek eritin.",
+   "Kehribar rengini alınca ocağı kapatın, fındığı ekleyip hızlıca karıştırın.",
+   "Kağıda dökün, spatulayla yayın. Soğuyunca kırın."
+  ],
+  "ipucu": "Erimiş şeker çok sıcaktır, ağır yanık yapar. Elinizle dokunmayın, çocukları ocaktan uzak tutun.",
+  "alerjen": "Fındık içerir.",
+  "urun": "set-krokan-ezme"
+ }
 ]

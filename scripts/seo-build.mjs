@@ -17,7 +17,7 @@ const clip = (t, n = 155) => { t = String(t || '').replace(/\s+/g, ' ').trim(); 
 const abs = p => /^https?:/.test(p) ? p : SITE + '/' + String(p || 'img/placeholder.svg').replace(/^\//, '');
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 
-const org = { '@type': 'Organization', name: 'Çatonut', url: SITE + '/', email: s.eposta || undefined,
+const org = { '@type': 'Organization', name: 'Çatonut', alternateName: ['Catonut', 'ÇATONUT', 'Çato Nut', 'catonut_tr'], url: SITE + '/', email: s.eposta || undefined,
   sameAs: [s.instagram, s.facebook, s.shopier_magaza, s.trendyol_magaza].filter(Boolean) };
 
 // <!--seo--> ... <!--/seo--> bloğu her derlemede yeniden yazılır
@@ -79,8 +79,8 @@ const minPrice = Math.min(...all.map(p => p.fiyat));
 const pages = {
   'index.html': { path: '/', title: 'Yağlı Fındık, Fındık Ezmesi ve Kakaolu Fındık Kreması | Çatonut',
     desc: clip(`Terme'nin yağlı fındığından siparişe göre kavrulan iç fındık, %85 fındıklı fındık ezmesi ve kakaolu fındık kreması. Shopier güvencesiyle öde, anlaşmalı kargoyla güvenle kapına gelsin. Yılbaşı paketi ve hediyelik kutu seçeneklerini keşfedin.`),
-    keywords: 'yılbaşı paketi, yılbaşı hediyesi, yılbaşı hediye kutusu, fındık hediyesi, kurumsal hediye, fındık ezmesi, kakaolu fındık kreması, kavrulmuş iç fındık',
-    schema: [{ '@context': 'https://schema.org', ...org }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Çatonut', url: SITE + '/',
+    keywords: 'fındık, fındık ezmesi, fındık kreması, kakaolu fındık kreması, kavrulmuş fındık, iç fındık, yağlı fındık, karadeniz fındığı, terme fındığı, fındık ezmesi fiyat, fındık krokan, fındık seti, fındık hediyesi, findik ezmesi, findik kremasi, çatonut, catonut',
+    schema: [{ '@context': 'https://schema.org', ...org }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Çatonut', alternateName: ['Catonut', 'ÇATONUT'], url: SITE + '/',
       potentialAction: { '@type': 'SearchAction', target: SITE + '/ara.html?q={q}', 'query-input': 'required name=q' } }] },
   'kurumsal-satis.html': { path: '/kurumsal-satis.html', title: 'Kurumsal ve Toptan Satış | Çatonut',
     desc: 'Çatonut kurumsal hediye kutuları, toptan fındık, fındık ezmesi ve kakaolu fındık kreması. Firmanıza özel adet ve teslimat planı için teklif isteyin.',
@@ -139,6 +139,24 @@ function urunOzeti(p) {
   return (kisa + ek + son).length <= 155 ? kisa + ek + son : clip(kisa, 155 - son.length) + son;
 }
 
+// Ürün ve kategori anahtar kelimeleri: yalnızca üründe gerçekten olan şeyler; Türkçe ve Türkçe karaktersiz yazımlar
+const kelime = {
+  ezme: ['fındık ezmesi', 'fındık ezmesi fiyat', 'fındık ezmesi 350 g', 'fındık püresi', 'kahvaltılık fındık ezmesi', 'sürülebilir fındık ezmesi', 'findik ezmesi', 'fındık ezmesi satın al'],
+  krema: ['kakaolu fındık kreması', 'fındık kreması', 'fındık kreması fiyatları', 'kakaolu krema', 'kahvaltılık fındık kreması', 'sürülebilir kakaolu fındık kreması', 'findik kremasi', 'kakaolu findik kremasi'],
+  kavrulmus: ['kavrulmuş fındık', 'kavrulmuş iç fındık', 'kavrulmuş fındık fiyatı', 'yağlı fındık', 'iç fındık', 'karadeniz fındığı', 'terme fındığı', 'kavrulmus findik', 'yagli findik', 'ic findik'],
+  naturel: ['naturel fındık', 'çiğ fındık', 'çiğ iç fındık', 'kavrulmamış fındık', 'cig findik'],
+  krokan: ['fındık krokan', 'fındık krokanı', 'fındık krokan fiyat', 'krokan', 'findik krokan'],
+};
+function anahtar(metin) {
+  const m = metin.toLocaleLowerCase('tr'), k = [];
+  if (/ezme/.test(m)) k.push(...kelime.ezme);
+  if (/krema/.test(m)) k.push(...kelime.krema);
+  if (/kavrulmuş|3'lü paket/.test(m)) k.push(...kelime.kavrulmus);
+  if (/naturel/.test(m)) k.push(...kelime.naturel);
+  if (/krokan/.test(m)) k.push(...kelime.krokan);
+  return [...new Set([...k, 'çatonut', 'catonut'])].join(', ');
+}
+
 // --- Ürün sayfaları ---
 for (const d of ['urun', 'kategori']) if (existsSync(d)) rmSync(d, { recursive: true });
 for (const p of all) {
@@ -152,7 +170,7 @@ for (const p of all) {
     : urunOzeti(p);
   const keywords = isYilbasi
     ? 'yılbaşı paketi, yılbaşı hediyesi, yılbaşı hediye kutusu, fındık hediyesi, kurumsal hediye, fındık krokan, fındıklı çikolata'
-    : '';
+    : anahtar(p.ad);
   const schema = [{ '@context': 'https://schema.org', '@type': 'Product', name: p.baslik || p.ad, description: clip(p.aciklama || p.kisa, 500),
       image: [abs(p.gorsel)], sku: p.kod, brand: { '@type': 'Brand', name: 'Çatonut' }, category: cat.ad,
       offers: { '@type': 'Offer', url: SITE + path, priceCurrency: 'TRY', price: Number(p.fiyat).toFixed(2), itemCondition: 'https://schema.org/NewCondition',
@@ -182,7 +200,7 @@ for (const c of cats) {
   const title = isYilbasiCategory ? 'Yılbaşı Paketi ve Yılbaşı Hediyesi | Çatonut' : ({ findik: 'Yağlı Fındık ve Kavrulmuş İç Fındık | Çatonut', 'findik-ezmesi': 'Fındık Ezmesi, %85 Fındıklı | Çatonut', 'kakaolu-findik-kremasi': 'Kakaolu Fındık Kreması, %40 Fındıklı | Çatonut', 'findik-setleri': 'Fındık Setleri: Ezme, Krema ve Fındık Paketleri | Çatonut' })[c.kod] || `${c.ad} | Çatonut`;
   const keywords = isYilbasiCategory
     ? 'yılbaşı paketi, yılbaşı hediyesi, yılbaşı hediye kutusu, fındık hediyesi, kurumsal hediye, fındık krokan, fındıklı çikolata'
-    : '';
+    : c.kod === 'findik' ? anahtar('kavrulmuş') : anahtar(c.ad + ' ' + (c.kod === 'findik-setleri' ? 'ezme krema kavrulmuş naturel krokan' : ''));
   const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: c.ad,
     itemListElement: ps.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/urun/${p.kod}.html`, name: p.ad })) }];
   let html = setHead(tpl('kategori', c.kod), seoHead({ title, desc, keywords, path, image: (ps[0] || {}).gorsel, schema }), true);
@@ -222,6 +240,45 @@ if (tarifler.length) {
   urls.push({ loc: path, pri: '0.7' });
 }
 
+// --- Fiyat ve bilgi sayfaları (fiyatlar urunler.json'dan gelir, elle yazılmaz) ---
+{
+  const u = k => all.find(p => p.kod === k), tl = n => Math.round(n).toLocaleString('tr-TR') + ' TL';
+  const satir = (k, ad, gram) => { const p = u(k); return p ? `<tr><th><a href="urun/${k}.html">${ad}</a></th><td>${gram.toLocaleString('tr-TR')} g</td><td>${tl(p.fiyat)}</td><td>${tl(p.fiyat / gram * 1000)}</td></tr>` : ''; };
+  const tablo = r => `<div style="overflow-x:auto"><table class="fark" style="width:100%;border-collapse:collapse;text-align:left"><thead><tr><th>Ürün</th><th>Net</th><th>Fiyat</th><th>1 kg karşılığı</th></tr></thead><tbody>${r}</tbody></table></div>`;
+  const bilgi = [
+    { kod: 'findik-fiyatlari', kirinti: 'Fındık fiyatları', title: 'Fındık Ezmesi, Krema ve Kavrulmuş Fındık Fiyatı | Çatonut',
+      h1: 'Fındık Ezmesi, Fındık Kreması ve Kavrulmuş Fındık Fiyatları',
+      desc: `Fındık ezmesi 350 g ${tl(u('findik-ezmesi-350g').fiyat)}, kakaolu fındık kreması 320 g ${tl(u('kakaolu-findik-kremasi').fiyat)}, kavrulmuş iç fındık 500 g ${tl(u('kavrulmus-ic-findik-500g').fiyat)}. 1 kg karşılıkları ve set fiyatları.`,
+      image: 'img/urunler/uclu-paket.jpg',
+      ic: `<p>Aşağıdaki tablolar catonut.com'daki güncel satış fiyatlarıdır. Kavanozların gramajı farklı olduğu için 1 kilogram karşılığını da yazdık, karşılaştırması kolay olsun.</p>
+<h2>Kavrulmuş fındık fiyatı</h2>${tablo(satir('kavrulmus-ic-findik-500g', 'Kavrulmuş iç fındık 500 g', 500) + satir('ikili-kavrulmus-findik', 'Kavrulmuş iç fındık 1 kg (2 x 500 g)', 1000) + satir('set-3-findik', 'Kavrulmuş iç fındık 1,5 kg (3 x 500 g)', 1500))}
+<h2>Fındık ezmesi fiyatı</h2>${tablo(satir('findik-ezmesi-350g', 'Fındık ezmesi 350 g', 350) + satir('ikili-findik-ezmesi', '2 kavanoz fındık ezmesi', 700) + satir('set-3-ezme', '3 kavanoz fındık ezmesi', 1050) + satir('set-4-ezme', '4 kavanoz fındık ezmesi', 1400))}
+<h2>Kakaolu fındık kreması fiyatı</h2>${tablo(satir('kakaolu-findik-kremasi', 'Kakaolu fındık kreması 320 g', 320) + satir('ikili-kakaolu-krema', '2 kavanoz kakaolu fındık kreması', 640) + satir('uclu-kakaolu-krema', '3 kavanoz kakaolu fındık kreması', 960) + satir('set-4-krema', '4 kavanoz kakaolu fındık kreması', 1280))}
+<h2>Kargo ücreti</h2><p>1.000 TL altındaki siparişlerde kargo 100 TL, 1.000 TL ve üzerinde ücretsizdir.</p>
+<h2>Fındık fiyatı neden değişir?</h2><ul><li>Kabuklu fındığın içi, toplam ağırlığın aşağı yukarı yarısıdır. Bu yüzden iç fındığın kilosu kabuklununkinin kabaca iki katıdır.</li><li>Kavrulunca fındık su kaybeder, kilosu hafifler. Kavrulmuş fındık çiğden bu nedenle pahalıdır.</li><li>Ezmede ve kremada fındık oranı fiyatı belirler. Etikette yüzdeye bakın.</li></ul>
+<p><a class="btn" href="kategori/findik-setleri.html">Bütün setleri gör</a></p>` },
+    { kod: 'yagli-findik-nedir', kirinti: 'Yağlı fındık nedir', title: 'Yağlı Fındık Nedir, Nasıl Anlaşılır? | Çatonut',
+      h1: 'Yağlı Fındık Nedir, Nasıl Anlaşılır?',
+      desc: 'Yağlı fındık nedir, kavrulunca zarı neden kolay çıkar, çiğ ve kavrulmuş fındık nasıl saklanır? Alırken bakılacak noktalarla kısa rehber.',
+      image: u('kavrulmus-ic-findik-500g').gorsel,
+      ic: `<p>Yağlı fındık, Karadeniz'de tombul çeşidi için kullanılan addır. Yağı boldur, içi yuvarlak ve dolgundur, kavrulunca zarını kolay bırakır. Fındık ezmesi ve çerezlik fındık için bu yüzden tercih edilir.</p>
+<h2>Yağlı fındık nasıl anlaşılır?</h2><ul><li>Şekli yuvarlağa yakındır. Uzun ya da köşeli taneler çoğunlukla başka çeşittir.</li><li>Kavrulduktan sonra avuçta ovunca kahverengi zarı büyük ölçüde dökülür.</li><li>Kırınca içi dolu ve açık krem renktedir, ağızda yağlı bir tat bırakır.</li><li>Acı ya da boya gibi bir koku varsa fındığın yağı bozulmuştur, almayın.</li></ul>
+<h2>Çiğ fındık mı, kavrulmuş fındık mı?</h2><p>Çiğ (naturel) fındık daha yumuşak ve süt tadına yakındır, daha uzun dayanır. Kavrulmuş fındık çıtırdır ve kokusu belirgindir, açıldıktan sonra daha çabuk tüketmek gerekir. Tatlı, kek ve ezme için kavrulmuş olan daha çok koku verir.</p>
+<h2>Çiğ fındık evde nasıl kavrulur?</h2><p>Fırını 150 dereceye ısıtın, fındığı tek sıra yayın. Arada karıştırarak 12-15 dakika kavurun. Rengi koyulaşmadan çıkarın, soğudukça çıtırlaşır.</p>
+<h2>Kavrulmuş fındık nasıl saklanır?</h2><p>Ağzı sıkı kapanan bir kapta, serin, kuru ve ışık almayan yerde saklayın. Uzun süre duracaksa buzdolabına ya da derin dondurucuya koyabilirsiniz. Kabı açmadan önce oda sıcaklığına gelmesini bekleyin, yoksa nemlenir.</p>
+<h2>Çatonut'un fındığı nereden geliyor?</h2><p>Kendi bahçemizden ve bölgemizin üreticilerinden. Siparişe göre kavrulup 500 g paketlerde gönderilir.</p>
+<p>Fındık alerji yapabilir. Bütün fındık küçük çocuklarda boğulmaya yol açabilir, 5 yaşından küçüklere bütün fındık vermeyin.</p>
+<p><a class="btn" href="urun/kavrulmus-ic-findik-500g.html">Kavrulmuş iç fındığı incele</a></p><p><a href="findik-fiyatlari.html">Fındık fiyatlarına bakın</a></p>` },
+  ];
+  for (const b of bilgi) {
+    const path = `/${b.kod}.html`, yz = { '@type': 'Organization', name: 'Çatonut' };
+    const ic = `<article class="wrap narrow prose"><nav class="crumbs"><a href="./">Ana Sayfa</a> / <a href="findik-ezmesi-rehberi.html">Rehber</a> / ${b.kirinti}</nav><h1>${esc(b.h1)}</h1>${b.ic}</article>`;
+    write(b.kod + '.html', await prerender(setHead(govdeli(b.kod, ic), seoHead({ title: b.title, desc: clip(b.desc), path, image: b.image, type: 'article',
+      schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: b.h1, inLanguage: 'tr', author: yz, publisher: yz, mainEntityOfPage: SITE + path }] }), true), path));
+    urls.push({ loc: path, pri: '0.7' });
+  }
+}
+
 // --- sitemap.xml ve robots.txt ---
 writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
@@ -232,13 +289,17 @@ ${urls.map(u => `  <url><loc>${SITE}${u.loc}</loc><lastmod>${today}</lastmod><pr
 const gcat = { 'findik': 'Food, Beverages & Tobacco > Food Items > Nuts & Seeds',
   'findik-ezmesi': 'Food, Beverages & Tobacco > Food Items > Condiments & Sauces > Nut Butters',
   'kakaolu-findik-kremasi': 'Food, Beverages & Tobacco > Food Items > Condiments & Sauces > Nut Butters' };
+// Alışveriş aramasında ürün adı başta olsun, marka sonda kalsın
+const feedBaslik = p => String(p.baslik || p.ad).replace(/^ÇATONUT (Premium )?/, '').replace(/Kakaolu Krema/g, 'Kakaolu Fındık Kreması') + ' – Çatonut';
+const feedTur = p => ({ 'findik': 'Kuruyemiş > Fındık > Kavrulmuş İç Fındık', 'findik-ezmesi': 'Kahvaltılık > Sürülebilir > Fındık Ezmesi', 'kakaolu-findik-kremasi': 'Kahvaltılık > Sürülebilir > Kakaolu Fındık Kreması',
+  'findik-setleri': 'Kahvaltılık > Fındık Setleri', 'yilbasi-paketi': 'Hediyelik > Yılbaşı Paketi' })[p.kategori] || 'Fındık';
 const strip = t => String(t || '').replace(/\s+/g, ' ').trim();
 writeFileSync('google-urunler.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0"><channel>
 <title>Çatonut</title><link>${SITE}/</link><description>Çatonut ürünleri</description>
 ${all.map(p => `<item>
 <g:id>${esc(p.kod)}</g:id>
-<title>${esc(p.baslik || p.ad)}</title>
+<title>${esc(feedBaslik(p))}</title>
 <description>${esc(clip(strip(p.aciklama || p.kisa), 4900))}</description>
 <link>${SITE}/urun/${esc(p.kod)}.html</link>
 <g:image_link>${esc(abs(p.gorsel))}</g:image_link>
@@ -249,7 +310,7 @@ ${p.eski_fiyat > p.fiyat ? `<g:price>${Number(p.eski_fiyat).toFixed(2)} TRY</g:p
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>${esc(gcat[p.kategori] || 'Food, Beverages & Tobacco > Food Items')}</g:google_product_category>
-<g:product_type>${esc((cats.find(c => c.kod === p.kategori) || {}).ad || '')}</g:product_type>
+<g:product_type>${esc(feedTur(p))}</g:product_type>
 </item>`).join('\n')}
 </channel></rss>
 `);
