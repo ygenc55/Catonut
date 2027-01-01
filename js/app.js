@@ -109,7 +109,7 @@ ${yorumlar.length ? `<section class="wrap" id="yorumlar"><h2 class="sec-title">M
     setInterval(() => show((cur + 1) % sl.length), 5000);
   } else if (page === 'kategori') {
     const k = kod || q.get('k'), name = catName(k) || 'Ürünler', cat = cats.find(c => c.kod === k) || {}; setTitle(name);
-    main.innerHTML = `<section class="wrap"><nav class="crumbs"><a href="./">Ana Sayfa</a> / ${esc(name)}</nav><h1>${esc(name)}</h1>${cat.aciklama ? `<p class="lead">${esc(cat.aciklama)}${k === 'findik-ezmesi' ? ' <a href="findik-ezmesi-rehberi.html">Fındık ezmesi rehberi →</a>' : ''}</p>` : ''}${grid(all.filter(p => p.kategori === k))}</section>`;
+    main.innerHTML = `<section class="wrap"><nav class="crumbs"><a href="./">Ana Sayfa</a> / ${esc(name)}</nav><h1>${esc(name)}</h1>${cat.aciklama ? `<p class="lead">${esc(cat.aciklama)}${k === 'findik-ezmesi' ? ' <a href="findik-ezmesi-rehberi.html">Fındık ezmesi rehberi →</a> <a href="findik-ezmesi-ile-findik-kremasi-farki.html">Ezme ve krema farkı →</a>' : ''}</p>` : ''}${grid(all.filter(p => p.kategori === k))}</section>`;
   } else if (page === 'ara') {
     const t = (q.get('q') || '').toLocaleLowerCase('tr').trim(); setTitle('Arama');
     const res = t ? all.filter(p => [p.ad, p.baslik, p.kisa].join(' ').toLocaleLowerCase('tr').includes(t)) : [];
