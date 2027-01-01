@@ -100,7 +100,7 @@ const pages = {
       author: { '@type': 'Organization', name: 'Çatonut' }, publisher: { '@type': 'Organization', name: 'Çatonut' },
       mainEntityOfPage: SITE + '/findik-ezmesi-ile-findik-kremasi-farki.html' }] },
   'iletisim.html': { path: '/iletisim.html', title: 'İletişim ve Sipariş Soruları | Çatonut', desc: `Çatonut ile iletişime geçin: sipariş, toptan alım ve ürün soruları için ${s.eposta || 'bize yazın'}.` },
-  'iade.html': { path: '/iade.html', title: 'İade ve Değişim Koşulları | Çatonut', desc: 'Çatonut iade ve değişim koşulları: 14 gün içinde iade hakkı ve süreç adımları.' },
+  'iade.html': { path: '/iade.html', title: 'İade ve Değişim Koşulları | Çatonut', desc: 'Çatonut iade ve değişim koşulları: açılmamış üründe 14 gün iade hakkı, iade kargosu bizden.' },
   'kvkk.html': { path: '/kvkk.html', title: 'KVKK Aydınlatma Metni | Çatonut', desc: 'Çatonut kişisel verilerin korunması (KVKK) aydınlatma metni.' },
   'nasil-siparis-verilir.html': { path: '/nasil-siparis-verilir.html', title: 'Nasıl Sipariş Verilir? | Çatonut',
     desc: 'Çatonut’tan 4 adımda sipariş: ürünü seçin, Satın Al’a dokunun, Shopier güvencesiyle ödeyin, anlaşmalı kargoyla kapınıza gelsin.' },
