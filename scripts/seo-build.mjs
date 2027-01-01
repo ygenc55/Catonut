@@ -85,7 +85,7 @@ const pages = {
   'kurumsal-satis.html': { path: '/kurumsal-satis.html', title: 'Kurumsal ve Toptan Satış | Çatonut',
     desc: 'Çatonut kurumsal hediye kutuları, toptan fındık, fındık ezmesi ve kakaolu fındık kreması. Firmanıza özel adet ve teslimat planı için teklif isteyin.',
     keywords: 'kurumsal hediye, toptan fındık, kurumsal yılbaşı hediyesi, toptan fındık ezmesi, bayilik' },
-  'hakkimizda.html': { path: '/hakkimizda.html', title: 'Hakkımızda | Çatonut',
+  'hakkimizda.html': { path: '/hakkimizda.html', title: 'Hakkımızda: Terme\'den Fındık Üreticisi | Çatonut',
     desc: 'Terme’de kurulmuş aile markası Çatonut: kendi bahçemizden ve bölgemizin üreticilerinden kavrulmuş iç fındık, fındık ezmesi ve kakaolu fındık kreması. Misyonumuz, vizyonumuz ve değerlerimiz.' },
   'findik-ezmesi-rehberi.html': { path: '/findik-ezmesi-rehberi.html', title: 'Fındık Ezmesi Nedir, Nasıl Tüketilir? | Çatonut Rehber', type: 'article',
     desc: 'Fındık ezmesi nedir, kakaolu fındık kremasından farkı ne, fındık oranına neden bakılmalı? Tüketim ve saklama önerileriyle kısa rehber.',
@@ -93,8 +93,8 @@ const pages = {
     schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: 'Fındık Ezmesi Nedir, Nasıl Tüketilir?', inLanguage: 'tr',
       author: { '@type': 'Organization', name: 'Çatonut' }, publisher: { '@type': 'Organization', name: 'Çatonut' },
       mainEntityOfPage: SITE + '/findik-ezmesi-rehberi.html' }] },
-  'iletisim.html': { path: '/iletisim.html', title: 'İletişim | Çatonut', desc: `Çatonut ile iletişime geçin: sipariş, toptan alım ve ürün soruları için ${s.eposta || 'bize yazın'}.` },
-  'iade.html': { path: '/iade.html', title: 'İade ve Değişim | Çatonut', desc: 'Çatonut iade ve değişim koşulları: 14 gün içinde iade hakkı ve süreç adımları.' },
+  'iletisim.html': { path: '/iletisim.html', title: 'İletişim ve Sipariş Soruları | Çatonut', desc: `Çatonut ile iletişime geçin: sipariş, toptan alım ve ürün soruları için ${s.eposta || 'bize yazın'}.` },
+  'iade.html': { path: '/iade.html', title: 'İade ve Değişim Koşulları | Çatonut', desc: 'Çatonut iade ve değişim koşulları: 14 gün içinde iade hakkı ve süreç adımları.' },
   'kvkk.html': { path: '/kvkk.html', title: 'KVKK Aydınlatma Metni | Çatonut', desc: 'Çatonut kişisel verilerin korunması (KVKK) aydınlatma metni.' },
   'nasil-siparis-verilir.html': { path: '/nasil-siparis-verilir.html', title: 'Nasıl Sipariş Verilir? | Çatonut',
     desc: 'Çatonut’tan 4 adımda sipariş: ürünü seçin, Satın Al’a dokunun, Shopier güvencesiyle ödeyin, anlaşmalı kargoyla kapınıza gelsin.' },
@@ -117,6 +117,22 @@ const tpl = (page, kod) => readFileSync('urun.html', 'utf8')
   .replace(/<body data-page="[^"]*"[^>]*>/, `<body data-page="${page}" data-kod="${esc(kod)}">`)
   .replace(/href="css\//g, 'href="/css/').replace(/src="js\//g, 'src="/js/');
 
+// Google'da kesilmemesi için başlık 60 karakteri geçmez; özet içerik + fiyat + sipariş bilgisi taşır
+const ozelBaslik = { 'besli-set': "5'li Fındık Seti: Ezme, Krema, Fındık, Krokan | Çatonut", 'uclu-paket': "3'lü Fındık Paketi: Ezme, Krema, Kavrulmuş | Çatonut",
+  'findik-ezmesi-350g': 'Fındık Ezmesi 350 g, %85 Fındık | Çatonut', 'kakaolu-findik-kremasi': 'Kakaolu Fındık Kreması 320 g, %40 Fındık | Çatonut',
+  'set-2-ezme-2-krema-findik': "5'li Set: 2 Ezme, 2 Kakaolu Krema, Kavrulmuş | Çatonut", 'set-krokan-ezme-krema': "3'lü Set: Fındık Krokanı, Ezme, Kakaolu Krema | Çatonut" };
+function kisaBaslik(p) {
+  if (ozelBaslik[p.kod]) return ozelBaslik[p.kod];
+  const t = String(p.baslik || p.ad).replace(/^ÇATONUT (Premium )?/, '');
+  return (t + ' | Çatonut').length <= 60 ? t + ' | Çatonut' : clip(t, 60);
+}
+function urunOzeti(p) {
+  const son = ` Fiyatı ${Number(p.fiyat).toLocaleString('tr-TR')} TL. Shopier'den kartla sipariş verin.`;
+  const kisa = p.kod === 'set-krokan-ezme-krema' ? 'Fındık krokanı 400 g, fındık ezmesi 350 g ve kakaolu fındık kreması 320 g.' : p.kod === 'set-2-ezme-2-krema-findik' ? '2 fındık ezmesi 350 g, 2 kakaolu fındık kreması 320 g ve kavrulmuş iç fındık 500 g.' : String(p.kisa).trim();
+  const ek = " Terme'den, Çatonut.";
+  return (kisa + ek + son).length <= 155 ? kisa + ek + son : clip(kisa, 155 - son.length) + son;
+}
+
 // --- Ürün sayfaları ---
 for (const d of ['urun', 'kategori']) if (existsSync(d)) rmSync(d, { recursive: true });
 for (const p of all) {
@@ -124,10 +140,10 @@ for (const p of all) {
   const isYilbasi = p.kategori === 'yilbasi-paketi' || p.kod === 'yilbasi-paketi';
   const title = isYilbasi
     ? 'Yılbaşı Paketi – 3 Ürünlü Fındık Hediyelik Kutu | Çatonut'
-    : `${p.baslik || p.ad} | Çatonut`;
+    : kisaBaslik(p);
   const desc = isYilbasi
     ? clip('Yılbaşı paketi: %85 fındık ezmesi, kakaolu fındık kreması ve kavrulmuş iç fındık tek kutuda. Yılbaşı hediyesi ve kurumsal hediye için özel paket.')
-    : clip(`${p.kisa} ${String(p.aciklama || '').split("\n")[0]}`);
+    : urunOzeti(p);
   const keywords = isYilbasi
     ? 'yılbaşı paketi, yılbaşı hediyesi, yılbaşı hediye kutusu, fındık hediyesi, kurumsal hediye, fındık krokan, fındıklı çikolata'
     : '';
@@ -157,7 +173,7 @@ for (const c of cats) {
   const desc = isYilbasiCategory
     ? clip('Yılbaşı paketi kategorisi: 3 ürünlü hediyelik kutu, 999 TL kampanya fiyatı (eski fiyat 1098 TL). Yılbaşı hediyesi ve kurumsal hediye için ideal seçenek.')
     : clip(c.aciklama || `Çatonut ${c.ad}: ${ps.map(p => p.ad).join(', ') || 'yakında'}. Terme\'nin yağlı fındığından, Shopier güvencesiyle sipariş verin.`);
-  const title = isYilbasiCategory ? 'Yılbaşı Paketi ve Yılbaşı Hediyesi | Çatonut' : `${c.ad} | Çatonut`;
+  const title = isYilbasiCategory ? 'Yılbaşı Paketi ve Yılbaşı Hediyesi | Çatonut' : ({ findik: 'Yağlı Fındık ve Kavrulmuş İç Fındık | Çatonut', 'findik-ezmesi': 'Fındık Ezmesi, %85 Fındıklı | Çatonut', 'kakaolu-findik-kremasi': 'Kakaolu Fındık Kreması, %40 Fındıklı | Çatonut', 'findik-setleri': 'Fındık Setleri: Ezme, Krema ve Fındık Paketleri | Çatonut' })[c.kod] || `${c.ad} | Çatonut`;
   const keywords = isYilbasiCategory
     ? 'yılbaşı paketi, yılbaşı hediyesi, yılbaşı hediye kutusu, fındık hediyesi, kurumsal hediye, fındık krokan, fındıklı çikolata'
     : '';
