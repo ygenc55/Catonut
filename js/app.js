@@ -53,6 +53,28 @@
     }
   })();
 
+  // Kimliksiz sayaç (çerez yok, kişi bilgisi yok): günlük ziyaret, geldiği yer, bakılan ürün, Satın Al tıklaması. Sonuçlar ziyaret.html'de
+  (() => {
+    let sahip = false, yeni = false;
+    try { sahip = localStorage.getItem('sayma') === '1'; yeni = !sessionStorage.getItem('sayildi'); } catch { return; }
+    if (sahip || !/(^|\.)catonut\.com$/.test(location.hostname) || navigator.webdriver) return;
+    const t = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' }).replace(/-/g, ''), ay = t.slice(0, 6);
+    const say = a => { try { fetch('https://abacus.jasoncameron.dev/hit/catonut/' + a, { keepalive: true }).catch(() => {}); } catch {} };
+    if (yeni) {
+      try { sessionStorage.setItem('sayildi', '1'); } catch {}
+      let r = ''; try { r = new URL(document.referrer).hostname; } catch {}
+      r += ' ' + (q.get('utm_source') || '');
+      const yer = [['instagram', /instagram/], ['google', /google/], ['bing', /bing/], ['trendyol', /trendyol/], ['shopier', /shopier/], ['facebook', /facebook|fb\./], ['yapayzeka', /chatgpt|openai|perplexity|claude|gemini/]].find(([, x]) => x.test(r));
+      say('g-' + t); say('k-' + (yer ? yer[0] : r.trim() ? 'diger' : 'dogrudan') + '-' + ay);
+    }
+    if (kod && page === 'urun') say(`u-${kod}-${ay}`);
+    document.addEventListener('click', e => {
+      const a = e.target.closest('a'); if (!a) return;
+      const p = a.textContent.trim() === 'Satın Al' && all.find(x => x.shopier_link === a.getAttribute('href'));
+      if (p) { say('sg-' + t); say(`s-${p.kod}-${ay}`); } else if (a.classList.contains('wa-float') || a.classList.contains('wa-btn')) say('c-' + ay);
+    });
+  })();
+
   // Hafif WebP kopyası (scripts/kucuk-resim.py üretir); dosya yoksa asıl resme döner
   const hafif = (g, k = 'k') => { g = g || 'img/placeholder.svg'; const m = /^img\/(.+)\.jpg(\?.*)?$/.exec(g);
     return m ? `src="img/${k}/${esc(m[1].replace(/\//g, '-'))}.webp" onerror="this.onerror=null;this.src='${esc(g)}'"` : `src="${esc(g)}"`; };
@@ -82,7 +104,10 @@
   const wa = waNo.length >= 11;
   const waLink = msg => `https://wa.me/${waNo}?text=${encodeURIComponent(msg)}`;
   const waIco = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.9 11.9 0 004.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>';
-  if (wa) document.body.insertAdjacentHTML('beforeend', `<a class="wa-float" href="${waLink('Merhaba, catonut.com üzerinden yazıyorum.')}" target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın">${waIco}<span>WhatsApp'tan yazın</span></a>`);
+  // Sohbet düğmesi: WhatsApp numarası varsa WhatsApp, yoksa Instagram mesajı açar
+  const sohbet = wa ? { href: waLink('Merhaba, catonut.com üzerinden yazıyorum.'), ad: "WhatsApp'tan yazın", ico: waIco, cls: '' }
+    : { href: 'https://ig.me/m/catonut_tr', ad: 'Bize sorun', cls: ' ig', ico: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg>' };
+  if (!document.querySelector('.wa-float')) document.body.insertAdjacentHTML('beforeend', `<a class="wa-float${sohbet.cls}" href="${sohbet.href}" target="_blank" rel="noopener" aria-label="${sohbet.ad}">${sohbet.ico}<span>${sohbet.ad}</span></a>`);
   const wc = document.getElementById('wa-kart'); if (wc) wc.innerHTML = wa ? `<div class="info-card"><h3>WhatsApp</h3><p><a href="${waLink('Merhaba, catonut.com üzerinden yazıyorum.')}" target="_blank" rel="noopener">WhatsApp'tan mesaj gönderin</a></p><p class="muted">Hızlı sorular için</p></div>` : '';
   if (page === 'ana') {
     const img = k => (all.find(p => p.kategori === k) || {}).gorsel || 'img/placeholder.svg';

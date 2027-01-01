@@ -92,3 +92,4 @@ label{display:flex;flex-direction:column;gap:4px;margin-bottom:12px;font-weight:
 
 .fark th,.fark td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}.fark tbody th{white-space:nowrap}
 .tarifler{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:20px 0}.tarifler a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;text-decoration:none;color:inherit}.tarifler b{display:block;color:var(--brown);font-size:19px}.tarifler span{color:var(--muted);font-size:15px}.tarifler p{margin:8px 0 0}
+.wa-float.ig{background:var(--brown)}.wa-float.ig:hover{background:#7a4722}@media (max-width:600px){.wa-float.ig span{display:inline}.wa-float.ig{padding:12px 16px;border-radius:30px}}
