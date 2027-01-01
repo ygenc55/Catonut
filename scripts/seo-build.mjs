@@ -190,6 +190,38 @@ for (const c of cats) {
   urls.push({ loc: path, pri: '0.7' });
 }
 
+// --- Tarifler (tarifler.json) ---
+// "gorsel" alanına yemeğin gerçek fotoğrafı eklenince Google tarif kartı (Recipe şeması) kendiliğinden açılır
+const tarifler = existsSync('tarifler.json') ? JSON.parse(readFileSync('tarifler.json', 'utf8')) : [];
+if (existsSync('tarif')) rmSync('tarif', { recursive: true });
+const govdeli = (kod, ic) => tpl('tarif', kod).replace(/<main id="icerik">[\s\S]*?<\/main>(<!--\/icerik-->)?/, () => `<main id="icerik">${ic}</main>`);
+for (const t of tarifler) {
+  const path = `/tarif/${t.kod}.html`, p = all.find(x => x.kod === t.urun) || {};
+  const ic = `<article class="wrap narrow prose"><nav class="crumbs"><a href="./">Ana Sayfa</a> / <a href="tarifler.html">Tarifler</a> / ${esc(t.ad)}</nav>
+<h1>${esc(t.ad)}</h1><p>${esc(t.ozet)}</p>${t.gorsel ? `<img src="${esc(t.gorsel)}" alt="${esc(t.ad)}" style="width:100%;height:auto;border-radius:12px">` : ''}
+<p><b>${esc(t.sure)}</b> · ${esc(t.kisi)}</p>
+<h2>Malzemeler</h2><ul>${t.malzeme.map(m => `<li>${esc(m)}</li>`).join('')}</ul>
+<h2>Yapılışı</h2><ol>${t.adim.map(a => `<li>${esc(a)}</li>`).join('')}</ol>
+<p>${esc(t.ipucu)}</p><p><b>Alerjen:</b> ${esc(t.alerjen)}</p>
+<h2>Bu tarifte kullandığımız ürün</h2><p>${esc(p.ad)}, ${Number(p.fiyat).toLocaleString('tr-TR')} TL.</p><p><a class="btn" href="urun/${esc(p.kod)}.html">Ürünü incele</a></p>
+<h2>Diğer tarifler</h2><ul>${tarifler.filter(x => x !== t).slice(0, 4).map(x => `<li><a href="tarif/${x.kod}.html">${esc(x.ad)}</a></li>`).join('')}</ul></article>`;
+  const yazar = { '@type': 'Organization', name: 'Çatonut' };
+  const schema = [t.gorsel ? { '@context': 'https://schema.org', '@type': 'Recipe', name: t.ad, description: t.ozet, image: [abs(t.gorsel)], author: yazar, totalTime: t.pt, recipeYield: t.kisi, inLanguage: 'tr',
+      recipeIngredient: t.malzeme, recipeInstructions: t.adim.map(x => ({ '@type': 'HowToStep', text: x })) }
+    : { '@context': 'https://schema.org', '@type': 'Article', headline: t.ad + ' Tarifi', author: yazar, publisher: yazar, inLanguage: 'tr', mainEntityOfPage: SITE + path }];
+  write(path.slice(1), await prerender(setHead(govdeli(t.kod, ic), seoHead({ title: `${t.ad} Tarifi | Çatonut`, desc: clip(t.ozet), path, image: t.gorsel || p.gorsel, type: 'article', schema }), true), path));
+  urls.push({ loc: path, pri: '0.6' });
+}
+if (tarifler.length) {
+  const path = '/tarifler.html', ic = `<section class="wrap narrow prose"><nav class="crumbs"><a href="./">Ana Sayfa</a> / Tarifler</nav><h1>Fındıklı Tarifler</h1>
+<p>Fındık ezmesi, kakaolu fındık kreması ve kavrulmuş fındıkla evde yapılan tarifler.</p>
+<div class="tarifler">${tarifler.map(t => `<a href="tarif/${t.kod}.html"><b>${esc(t.ad)}</b><span>${esc(t.sure)} · ${esc(t.kisi)}</span><p>${esc(t.ozet)}</p></a>`).join('')}</div>
+<p>Bütün fındık küçük çocuklarda boğulmaya yol açabilir. 5 yaşından küçüklere bütün fındık vermeyin.</p></section>`;
+  write('tarifler.html', await prerender(setHead(govdeli('tarifler', ic), seoHead({ title: 'Fındıklı Tarifler: Ezmeli, Kremalı, Kurabiye | Çatonut', desc: 'Fındık ezmeli kurabiye, yulaf lapası, hurma topları ve kakaolu fındık kremalı krep: ölçülü, kısa ve evde yapılan fındıklı tarifler.', path, image: 'img/urunler/uclu-paket.jpg',
+    schema: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Fındıklı tarifler', itemListElement: tarifler.map((t, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/tarif/${t.kod}.html`, name: t.ad })) }] }), true), path));
+  urls.push({ loc: path, pri: '0.7' });
+}
+
 // --- sitemap.xml ve robots.txt ---
 writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
@@ -212,6 +244,7 @@ ${all.map(p => `<item>
 <g:image_link>${esc(abs(p.gorsel))}</g:image_link>
 ${(p.ek_gorseller || []).map(g => `<g:additional_image_link>${esc(abs(g))}</g:additional_image_link>\n`).join('')}<g:availability>${p.stokta ? 'in_stock' : 'out_of_stock'}</g:availability>
 ${p.eski_fiyat > p.fiyat ? `<g:price>${Number(p.eski_fiyat).toFixed(2)} TRY</g:price>\n<g:sale_price>${Number(p.fiyat).toFixed(2)} TRY</g:sale_price>` : `<g:price>${Number(p.fiyat).toFixed(2)} TRY</g:price>`}
+<g:shipping><g:country>TR</g:country><g:price>${p.fiyat >= 1000 ? '0.00' : '100.00'} TRY</g:price></g:shipping>
 <g:brand>Çatonut</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
