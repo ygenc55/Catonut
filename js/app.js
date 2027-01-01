@@ -18,7 +18,7 @@
   const catName = k => (cats.find(c => c.kod === k) || {}).ad || '';
 
   const logo = `<a class="logo" href="./" aria-label="Çatonut ana sayfa"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path d="M20 5c-9 0-15 7-15 16 0 8 7 14 15 14s15-6 15-14C35 12 29 5 20 5z" fill="#a0612f"/><path d="M6 17c4-6 9-8 14-8s10 2 14 8c-4-2-9-3-14-3S10 15 6 17z" fill="#5a3418"/><path d="M20 3v6" stroke="#5a3418" stroke-width="3" stroke-linecap="round"/><ellipse cx="14" cy="24" rx="3.5" ry="2.2" fill="#ffffff40"/></svg><span>ÇATO<b>NUT</b></span></a>`;
-  document.getElementById('ust').innerHTML = `<div class="topbar">${s.trendyol_magaza ? `<a href="./#urunler">Trendyol'da da varız, <b>en uygun fiyat catonut.com'da</b></a>` : ''}${s.duyuru ? `<span>${esc(s.duyuru)}</span>` : ''}</div>
+  document.getElementById('ust').innerHTML = `<div class="topbar">${s.trendyol_magaza ? `<a href="./#urunler">Trendyol'da da varız, <b>setlerde en uygun fiyat catonut.com'da</b></a>` : ''}${s.duyuru ? `<span>${esc(s.duyuru)}</span>` : ''}</div>
 <header class="header"><div class="wrap head-row">${logo}
 <form class="search" action="ara.html"><input name="q" placeholder="Ürün ara..." aria-label="Ürün ara" value="${esc(q.get('q'))}"><button>Ara</button></form>
 <nav class="head-links">${s.shopier_magaza ? `<a href="${esc(s.shopier_magaza)}" rel="noopener">Mağazamız</a>` : ''}<a href="nasil-siparis-verilir.html">Nasıl Sipariş Verilir?</a><a href="kurumsal-satis.html">Kurumsal Satış</a><a href="iletisim.html">İletişim</a></nav></div>
